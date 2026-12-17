@@ -1,0 +1,185 @@
+{
+ "doc": "doc_05.txt",
+ "format": "txt",
+ "status": "ok",
+ "kind": "gazette_notice",
+ "text_length": 714,
+ "notes": [],
+ "main_org": {
+  "name": "نیرو گستران پارمیدا",
+  "form": "سهامی خاص",
+  "id": "10380485509",
+  "reg": "33371"
+ },
+ "extractions": [
+  {
+   "id": "doc_05.txt#1",
+   "doc": "doc_05.txt",
+   "type": "date",
+   "text": "1401/12/10",
+   "position": 704,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1401/12/10",
+    "calendar": "jalali",
+    "label": "شهرستان — تاریخ انتشار"
+   }
+  },
+  {
+   "id": "doc_05.txt#2",
+   "doc": "doc_05.txt",
+   "type": "date",
+   "text": "20/10/1401",
+   "position": 226,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1401/10/20",
+    "calendar": "jalali",
+    "label": "صورتجلسه هیات مدیره مورخ"
+   }
+  },
+  {
+   "id": "doc_05.txt#3",
+   "doc": "doc_05.txt",
+   "type": "reference",
+   "text": "روزنامه رسمی شماره 22707 شهرستان — تاریخ انتشار 1401/12/10",
+   "position": 656,
+   "method": "regex:gazette_footer",
+   "attrs": {
+    "gazette_no": "22707",
+    "publication_date": "1401/12/10"
+   }
+  },
+  {
+   "id": "doc_05.txt#4",
+   "doc": "doc_05.txt",
+   "type": "organisation",
+   "text": "نیرو گستران پارمیدا",
+   "position": 18,
+   "method": "header:gazette_notice",
+   "attrs": {
+    "role_hint": "document_subject",
+    "national_id": "10380485509",
+    "registration_no": "33371",
+    "legal_form": "سهامی خاص"
+   }
+  },
+  {
+   "id": "doc_05.txt#5",
+   "doc": "doc_05.txt",
+   "type": "person",
+   "text": "علی رمضانی خوزستانی",
+   "position": 258,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "0064478319"
+   }
+  },
+  {
+   "id": "doc_05.txt#6",
+   "doc": "doc_05.txt",
+   "type": "person",
+   "text": "حامد مهذب رحیم زاده",
+   "position": 347,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "0937902748"
+   }
+  },
+  {
+   "id": "doc_05.txt#7",
+   "doc": "doc_05.txt",
+   "type": "person",
+   "text": "علیرضا سرخوش",
+   "position": 426,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "0942010744"
+   }
+  },
+  {
+   "id": "doc_05.txt#8",
+   "doc": "doc_05.txt",
+   "type": "relation",
+   "text": "علی رمضانی خوزستانی -> مدیرعامل @ نیرو گستران پارمیدا",
+   "position": 258,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "علی رمضانی خوزستانی",
+    "person_code": "0064478319",
+    "role_raw": "مدیرعامل",
+    "role": "ceo",
+    "target_name": "نیرو گستران پارمیدا",
+    "target_id": "10380485509",
+    "status": "current",
+    "date": "1401/10/20",
+    "date_kind": "decision",
+    "evidence": "به سمت مدیرعامل و عضو اصلی هیات مدیره و"
+   }
+  },
+  {
+   "id": "doc_05.txt#9",
+   "doc": "doc_05.txt",
+   "type": "relation",
+   "text": "علی رمضانی خوزستانی -> عضو اصلی هیات مدیره @ نیرو گستران پارمیدا",
+   "position": 258,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "علی رمضانی خوزستانی",
+    "person_code": "0064478319",
+    "role_raw": "عضو اصلی هیات مدیره",
+    "role": "board_member",
+    "target_name": "نیرو گستران پارمیدا",
+    "target_id": "10380485509",
+    "status": "current",
+    "date": "1401/10/20",
+    "date_kind": "decision",
+    "evidence": "به سمت مدیرعامل و عضو اصلی هیات مدیره و"
+   }
+  },
+  {
+   "id": "doc_05.txt#10",
+   "doc": "doc_05.txt",
+   "type": "relation",
+   "text": "حامد مهذب رحیم زاده -> نایب رئیس هیات مدیره @ نیرو گستران پارمیدا",
+   "position": 347,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "حامد مهذب رحیم زاده",
+    "person_code": "0937902748",
+    "role_raw": "نایب رئیس هیات مدیره",
+    "role": "vice_chair",
+    "target_name": "نیرو گستران پارمیدا",
+    "target_id": "10380485509",
+    "status": "current",
+    "date": "1401/10/20",
+    "date_kind": "decision",
+    "evidence": "به سمت نایب رئیس هیات مدیره و"
+   }
+  },
+  {
+   "id": "doc_05.txt#11",
+   "doc": "doc_05.txt",
+   "type": "relation",
+   "text": "علیرضا سرخوش -> رئیس هیات مدیره @ نیرو گستران پارمیدا",
+   "position": 426,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "علیرضا سرخوش",
+    "person_code": "0942010744",
+    "role_raw": "رئیس هیات مدیره",
+    "role": "chair",
+    "target_name": "نیرو گستران پارمیدا",
+    "target_id": "10380485509",
+    "status": "current",
+    "date": "1401/10/20",
+    "date_kind": "decision",
+    "evidence": "به سمت رئیس هیات مدیره برای مدت دو سال انتخاب گردیدند. کلیه اوراق و اسناد بهادار و تعهد آور رسمی و بانکی با امضاء مدیرعامل و یک نفر از اعضاء هیات مدیره همراه با مهر شرکت معتبر خواهد بود.  روزنامه رسمی"
+   }
+  }
+ ]
+}

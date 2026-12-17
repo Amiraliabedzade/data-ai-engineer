@@ -1,0 +1,374 @@
+{
+ "doc": "doc_09.pdf",
+ "format": "pdf",
+ "status": "ok",
+ "kind": "codal_board_table",
+ "text_length": 1869,
+ "notes": [],
+ "main_org": {
+  "name": "تأمین سرمایه کاردان",
+  "symbol": "تکاردان"
+ },
+ "extractions": [
+  {
+   "id": "doc_09.pdf#1",
+   "doc": "doc_09.pdf",
+   "type": "date",
+   "text": "1403/04/24",
+   "position": 239,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1403/04/24",
+    "calendar": "jalali",
+    "label": "مجمع عمومی عادی مورخ"
+   }
+  },
+  {
+   "id": "doc_09.pdf#2",
+   "doc": "doc_09.pdf",
+   "type": "date",
+   "text": "1404/07/01",
+   "position": 273,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1404/07/01",
+    "calendar": "jalali",
+    "label": "جلسه هیات مدیره مورخ"
+   }
+  },
+  {
+   "id": "doc_09.pdf#3",
+   "doc": "doc_09.pdf",
+   "type": "organisation",
+   "text": "تأمین سرمایه کاردان",
+   "position": 61,
+   "method": "header:codal_board_table",
+   "attrs": {
+    "role_hint": "document_subject",
+    "symbol": "تکاردان"
+   }
+  },
+  {
+   "id": "doc_09.pdf#4",
+   "doc": "doc_09.pdf",
+   "type": "organisation",
+   "text": "بانک سامان",
+   "position": "table0.row2",
+   "method": "table:board_row",
+   "attrs": {
+    "national_id": "10101972093",
+    "role_hint": "represented_member"
+   }
+  },
+  {
+   "id": "doc_09.pdf#5",
+   "doc": "doc_09.pdf",
+   "type": "person",
+   "text": "مهدی کرباسیان",
+   "position": "table0.row2",
+   "method": "table:board_row",
+   "attrs": {
+    "national_code": "1286412447"
+   }
+  },
+  {
+   "id": "doc_09.pdf#6",
+   "doc": "doc_09.pdf",
+   "type": "relation",
+   "text": "مهدی کرباسیان -> رئیس هیات مدیره @ تأمین سرمایه کاردان",
+   "position": "table0.row2",
+   "method": "relation:person_role:table",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "مهدی کرباسیان",
+    "person_code": "1286412447",
+    "role_raw": "رئیس هیات مدیره",
+    "role": "chair",
+    "target_name": "تأمین سرمایه کاردان",
+    "represents_name": "بانک سامان",
+    "represents_id": "10101972093",
+    "status": "new",
+    "date": "1404/07/01",
+    "date_kind": "board_meeting",
+    "duty": "غیر موظف",
+    "evidence": "تایید صالحیت شده | خیر | خیر | مدیریت | دکترا | غیر موظف | رئیس هیات مدیره | 1286412447 | مهدی کرباسیان | مهدی کرباسیان | 10101972093 | بانک سامان | بانک سامان"
+   }
+  },
+  {
+   "id": "doc_09.pdf#7",
+   "doc": "doc_09.pdf",
+   "type": "organisation",
+   "text": "بانک تجارت",
+   "position": "table0.row3",
+   "method": "table:board_row",
+   "attrs": {
+    "national_id": "10100834460",
+    "role_hint": "represented_member"
+   }
+  },
+  {
+   "id": "doc_09.pdf#8",
+   "doc": "doc_09.pdf",
+   "type": "person",
+   "text": "سیدعلی اکرمی",
+   "position": "table0.row3",
+   "method": "table:board_row",
+   "attrs": {
+    "national_code": "0070104379"
+   }
+  },
+  {
+   "id": "doc_09.pdf#9",
+   "doc": "doc_09.pdf",
+   "type": "relation",
+   "text": "سیدعلی اکرمی -> عضو هیات مدیره @ تأمین سرمایه کاردان",
+   "position": "table0.row3",
+   "method": "relation:person_role:table",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "سیدعلی اکرمی",
+    "person_code": "0070104379",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "تأمین سرمایه کاردان",
+    "represents_name": "بانک تجارت",
+    "represents_id": "10100834460",
+    "status": "new",
+    "date": "1404/07/01",
+    "date_kind": "board_meeting",
+    "duty": "موظف",
+    "evidence": "تایید صالحیت شده | خیر | خیر | مدیریت اجرایی | کارشناسی ارشد | موظف | عضو هیات مدیره | 0070104379 | سیدعلی اکرمی | سیدعلی اکرمی | 10100834460 | بانک تجارت | بانک تجارت"
+   }
+  },
+  {
+   "id": "doc_09.pdf#10",
+   "doc": "doc_09.pdf",
+   "type": "organisation",
+   "text": "توسعه سرمایه گذاری سامان",
+   "position": "table0.row4",
+   "method": "table:board_row",
+   "attrs": {
+    "national_id": "10102703061",
+    "role_hint": "represented_member"
+   }
+  },
+  {
+   "id": "doc_09.pdf#11",
+   "doc": "doc_09.pdf",
+   "type": "person",
+   "text": "حمیدرضا لهراسبی",
+   "position": "table0.row4",
+   "method": "table:board_row",
+   "attrs": {
+    "national_code": "0063893495"
+   }
+  },
+  {
+   "id": "doc_09.pdf#12",
+   "doc": "doc_09.pdf",
+   "type": "relation",
+   "text": "حمیدرضا لهراسبی -> عضو هیات مدیره @ تأمین سرمایه کاردان",
+   "position": "table0.row4",
+   "method": "relation:person_role:table",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "حمیدرضا لهراسبی",
+    "person_code": "0063893495",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "تأمین سرمایه کاردان",
+    "represents_name": "توسعه سرمایه گذاری سامان",
+    "represents_id": "10102703061",
+    "status": "new",
+    "date": "1404/07/01",
+    "date_kind": "board_meeting",
+    "duty": "غیر موظف",
+    "evidence": "تایید صالحیت شده | خیر | خیر | حسابداری | کارشناسی ارشد | غیر موظف | عضو هیات مدیره | 0063893495 | حمیدرضا لهراسبی | فاقد نماینده | 10102703061 | توسعه سرمایه گذاری سامان | توسعه سرمایه گذاری سامان"
+   }
+  },
+  {
+   "id": "doc_09.pdf#13",
+   "doc": "doc_09.pdf",
+   "type": "organisation",
+   "text": "سرمایه گذاری و ساختمانی تجارت",
+   "position": "table0.row5",
+   "method": "table:board_row",
+   "attrs": {
+    "national_id": "10101016420",
+    "role_hint": "represented_member"
+   }
+  },
+  {
+   "id": "doc_09.pdf#14",
+   "doc": "doc_09.pdf",
+   "type": "person",
+   "text": "حسین بهادری جهرمی",
+   "position": "table0.row5",
+   "method": "table:board_row",
+   "attrs": {
+    "national_code": "0440280011"
+   }
+  },
+  {
+   "id": "doc_09.pdf#15",
+   "doc": "doc_09.pdf",
+   "type": "relation",
+   "text": "حسین بهادری جهرمی -> عضو هیات مدیره @ تأمین سرمایه کاردان",
+   "position": "table0.row5",
+   "method": "relation:person_role:table",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "حسین بهادری جهرمی",
+    "person_code": "0440280011",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "تأمین سرمایه کاردان",
+    "represents_name": "سرمایه گذاری و ساختمانی تجارت",
+    "represents_id": "10101016420",
+    "status": "new",
+    "date": "1404/07/01",
+    "date_kind": "board_meeting",
+    "duty": "غیر موظف",
+    "evidence": "تایید صالحیت شده | خیر | خیر | مهندسی مالی | کارشناسی ارشد | غیر موظف | عضو هیات مدیره | 0440280011 | حسین بهادری جهرمی | حسین بهادری جهرمی | 10101016420 | سرمایه گذاری و ساختمانی تجارت | سرمایه گذاری و ساختمانی تجارت"
+   }
+  },
+  {
+   "id": "doc_09.pdf#16",
+   "doc": "doc_09.pdf",
+   "type": "organisation",
+   "text": "سرمایه گذاری ایرانیان",
+   "position": "table0.row6",
+   "method": "table:board_row",
+   "attrs": {
+    "national_id": "10102454621",
+    "role_hint": "represented_member"
+   }
+  },
+  {
+   "id": "doc_09.pdf#17",
+   "doc": "doc_09.pdf",
+   "type": "person",
+   "text": "کیومرث شریفی",
+   "position": "table0.row6",
+   "method": "table:board_row",
+   "attrs": {
+    "national_code": "2296950450"
+   }
+  },
+  {
+   "id": "doc_09.pdf#18",
+   "doc": "doc_09.pdf",
+   "type": "relation",
+   "text": "کیومرث شریفی -> عضو هیات مدیره @ تأمین سرمایه کاردان",
+   "position": "table0.row6",
+   "method": "relation:person_role:table",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "کیومرث شریفی",
+    "person_code": "2296950450",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "تأمین سرمایه کاردان",
+    "represents_name": "سرمایه گذاری ایرانیان",
+    "represents_id": "10102454621",
+    "status": "new",
+    "date": "1404/07/01",
+    "date_kind": "board_meeting",
+    "duty": "غیر موظف",
+    "evidence": "تایید صالحیت شده | خیر | خیر | مدیریت | دکترا | غیر موظف | عضو هیات مدیره | 2296950450 | کیومرث شریفی | کیومرث شریفی | 10102454621 | سرمایه گذاری ایرانیان | سرمایه گذاری ایرانیان"
+   }
+  },
+  {
+   "id": "doc_09.pdf#19",
+   "doc": "doc_09.pdf",
+   "type": "organisation",
+   "text": "اعتبارسنجی حافظ سامان ایرانیان",
+   "position": "table0.row7",
+   "method": "table:board_row",
+   "attrs": {
+    "national_id": "10103455797",
+    "role_hint": "represented_member"
+   }
+  },
+  {
+   "id": "doc_09.pdf#20",
+   "doc": "doc_09.pdf",
+   "type": "person",
+   "text": "احسان ترکمن",
+   "position": "table0.row7",
+   "method": "table:board_row",
+   "attrs": {
+    "national_code": "0069429634"
+   }
+  },
+  {
+   "id": "doc_09.pdf#21",
+   "doc": "doc_09.pdf",
+   "type": "relation",
+   "text": "احسان ترکمن -> عضو هیات مدیره @ تأمین سرمایه کاردان",
+   "position": "table0.row7",
+   "method": "relation:person_role:table",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "احسان ترکمن",
+    "person_code": "0069429634",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "تأمین سرمایه کاردان",
+    "represents_name": "اعتبارسنجی حافظ سامان ایرانیان",
+    "represents_id": "10103455797",
+    "status": "new",
+    "date": "1404/07/01",
+    "date_kind": "board_meeting",
+    "duty": "غیر موظف",
+    "evidence": "تایید صالحیت شده | خیر | خیر | حسابداری | کارشناسی ارشد | غیر موظف | عضو هیات مدیره | 0069429634 | احسان ترکمن | احسان ترکمن | 10103455797 | اعتبارسنجی حافظ سامان ایرانیان | اعتبارسنجی حافظ سامان ایرانیان"
+   }
+  },
+  {
+   "id": "doc_09.pdf#22",
+   "doc": "doc_09.pdf",
+   "type": "organisation",
+   "text": "زیر ساخت فناوری تجارت ایرانیان",
+   "position": "table0.row8",
+   "method": "table:board_row",
+   "attrs": {
+    "national_id": "10101023892",
+    "role_hint": "represented_member"
+   }
+  },
+  {
+   "id": "doc_09.pdf#23",
+   "doc": "doc_09.pdf",
+   "type": "person",
+   "text": "محمدابراهیم آقابابائی",
+   "position": "table0.row8",
+   "method": "table:board_row",
+   "attrs": {
+    "national_code": "5659639968"
+   }
+  },
+  {
+   "id": "doc_09.pdf#24",
+   "doc": "doc_09.pdf",
+   "type": "relation",
+   "text": "محمدابراهیم آقابابائی -> نایب رئیس هیات مدیره @ تأمین سرمایه کاردان",
+   "position": "table0.row8",
+   "method": "relation:person_role:table",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "محمدابراهیم آقابابائی",
+    "person_code": "5659639968",
+    "role_raw": "نایب رئیس هیات مدیره",
+    "role": "vice_chair",
+    "target_name": "تأمین سرمایه کاردان",
+    "represents_name": "زیر ساخت فناوری تجارت ایرانیان",
+    "represents_id": "10101023892",
+    "status": "new",
+    "date": "1404/07/01",
+    "date_kind": "board_meeting",
+    "duty": "غیر موظف",
+    "evidence": "تایید صالحیت شده | خیر | خیر | علوم اقتصادی | دکترا | غیر موظف | نایب رئیس هیات مدیره | 5659639968 | محمدابراهیم آقابابائی | محمدابراهیم آقابابائی | 10101023892 | زیر ساخت فناوری تجارت ایرانیان | زیر ساخت فناوری تجارت ایرانیان"
+   }
+  }
+ ]
+}

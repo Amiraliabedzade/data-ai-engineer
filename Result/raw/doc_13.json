@@ -1,0 +1,78 @@
+{
+ "doc": "doc_13.pdf",
+ "format": "pdf",
+ "status": "ok",
+ "kind": "codal_agm_invitation",
+ "text_length": 1029,
+ "notes": [],
+ "main_org": {
+  "name": "کارگزاری توسعه معاملت کیان",
+  "id": "10101548510"
+ },
+ "extractions": [
+  {
+   "id": "doc_13.pdf#1",
+   "doc": "doc_13.pdf",
+   "type": "date",
+   "text": "1402/03/13",
+   "position": 25,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1402/03/13",
+    "calendar": "jalali",
+    "label": "بسمه تعالی تاریخ انتشار:"
+   }
+  },
+  {
+   "id": "doc_13.pdf#2",
+   "doc": "doc_13.pdf",
+   "type": "date",
+   "text": "1401/12/29",
+   "position": 253,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1401/12/29",
+    "calendar": "jalali",
+    "label": "سال مالی منتهی به"
+   }
+  },
+  {
+   "id": "doc_13.pdf#3",
+   "doc": "doc_13.pdf",
+   "type": "date",
+   "text": "1402/03/23",
+   "position": 474,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1402/03/23",
+    "calendar": "jalali",
+    "label": "روز سه شنبه مورخ"
+   }
+  },
+  {
+   "id": "doc_13.pdf#4",
+   "doc": "doc_13.pdf",
+   "type": "date",
+   "text": "1401/12/29",
+   "position": 702,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1401/12/29",
+    "calendar": "jalali",
+    "label": "(دوره) مالی منتهی به"
+   }
+  },
+  {
+   "id": "doc_13.pdf#5",
+   "doc": "doc_13.pdf",
+   "type": "organisation",
+   "text": "کارگزاری توسعه معاملت کیان",
+   "position": 88,
+   "method": "header:codal_agm_invitation",
+   "attrs": {
+    "role_hint": "document_subject",
+    "national_id": "10101548510"
+   }
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "doc": "doc_03.xls",
+ "format": "xls",
+ "status": "ok",
+ "kind": "financial_statement",
+ "text_length": 11617,
+ "notes": [
+  "file has .xls extension but is HTML",
+  "statement names no company; only period dates extracted, not tied to any org"
+ ],
+ "main_org": null,
+ "extractions": [
+  {
+   "id": "doc_03.xls#1",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1405/06/31",
+   "position": 2593,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1405/06/31",
+    "calendar": "jalali",
+    "label": "واقعی دوره منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#2",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1404/06/31",
+   "position": 2626,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1404/06/31",
+    "calendar": "jalali",
+    "label": "واقعی دوره منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#3",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1404/12/29",
+   "position": 2678,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1404/12/29",
+    "calendar": "jalali",
+    "label": "سال مالی منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#4",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1405/06/31",
+   "position": 5486,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1405/06/31",
+    "calendar": "jalali",
+    "label": "واقعی دوره منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#5",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1404/06/31",
+   "position": 5586,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1404/06/31",
+    "calendar": "jalali",
+    "label": "واقعی دوره منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#6",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1404/12/29",
+   "position": 5686,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1404/12/29",
+    "calendar": "jalali",
+    "label": "واقعی دوره منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#7",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1405/06/31",
+   "position": 5842,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1405/06/31",
+    "calendar": "jalali",
+    "label": "واقعی دوره منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#8",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1404/06/31",
+   "position": 5875,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1404/06/31",
+    "calendar": "jalali",
+    "label": "واقعی دوره منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#9",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1404/12/29",
+   "position": 5927,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1404/12/29",
+    "calendar": "jalali",
+    "label": "سال مالی منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#10",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1405/06/31",
+   "position": 8081,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1405/06/31",
+    "calendar": "jalali",
+    "label": "واقعی دوره منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#11",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1404/06/31",
+   "position": 8181,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1404/06/31",
+    "calendar": "jalali",
+    "label": "واقعی دوره منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#12",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1404/12/29",
+   "position": 8281,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1404/12/29",
+    "calendar": "jalali",
+    "label": "واقعی دوره منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#13",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1405/12/29",
+   "position": 10951,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1405/12/29",
+    "calendar": "jalali",
+    "label": "مالی شناسایی درآمد |"
+   }
+  },
+  {
+   "id": "doc_03.xls#14",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1404/12/29",
+   "position": 10966,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1404/12/29",
+    "calendar": "jalali",
+    "label": "| 1405/12/29 | *"
+   }
+  },
+  {
+   "id": "doc_03.xls#15",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1405/06/31",
+   "position": 11519,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1405/06/31",
+    "calendar": "jalali",
+    "label": "6 ماهه منتهی به"
+   }
+  },
+  {
+   "id": "doc_03.xls#16",
+   "doc": "doc_03.xls",
+   "type": "date",
+   "text": "1405/06/31",
+   "position": 11601,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1405/06/31",
+    "calendar": "jalali",
+    "label": "سال تا پایان تاریخ"
+   }
+  }
+ ]
+}

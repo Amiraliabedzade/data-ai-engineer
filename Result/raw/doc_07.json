@@ -1,0 +1,165 @@
+{
+ "doc": "doc_07.txt",
+ "format": "txt",
+ "status": "ok",
+ "kind": "gazette_notice",
+ "text_length": 692,
+ "notes": [],
+ "main_org": {
+  "name": "کارگزاری بورس آثل",
+  "form": "سهامی خاص",
+  "id": "10101548510",
+  "reg": "111128"
+ },
+ "extractions": [
+  {
+   "id": "doc_07.txt#1",
+   "doc": "doc_07.txt",
+   "type": "date",
+   "text": "1395/02/04",
+   "position": 682,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1395/02/04",
+    "calendar": "jalali",
+    "label": "تهران — تاریخ انتشار"
+   }
+  },
+  {
+   "id": "doc_07.txt#2",
+   "doc": "doc_07.txt",
+   "type": "date",
+   "text": "23/10/1394",
+   "position": 144,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1394/10/23",
+    "calendar": "jalali",
+    "label": "عمومی عادی سالیانه مورخ"
+   }
+  },
+  {
+   "id": "doc_07.txt#3",
+   "doc": "doc_07.txt",
+   "type": "date",
+   "text": "25/11/94",
+   "position": 182,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1394/11/25",
+    "calendar": "jalali",
+    "label": "مجوز شماره 7441,121 مورخ"
+   }
+  },
+  {
+   "id": "doc_07.txt#4",
+   "doc": "doc_07.txt",
+   "type": "date",
+   "text": "31/6/94",
+   "position": 350,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1394/06/31",
+    "calendar": "jalali",
+    "label": "سال مالی منتهی به"
+   }
+  },
+  {
+   "id": "doc_07.txt#5",
+   "doc": "doc_07.txt",
+   "type": "reference",
+   "text": "مجوز شماره 7441,121",
+   "position": 157,
+   "method": "regex:permit_no",
+   "attrs": {}
+  },
+  {
+   "id": "doc_07.txt#6",
+   "doc": "doc_07.txt",
+   "type": "reference",
+   "text": "روزنامه رسمی شماره 20717 تهران — تاریخ انتشار 1395/02/04",
+   "position": 636,
+   "method": "regex:gazette_footer",
+   "attrs": {
+    "gazette_no": "20717",
+    "publication_date": "1395/02/04"
+   }
+  },
+  {
+   "id": "doc_07.txt#7",
+   "doc": "doc_07.txt",
+   "type": "organisation",
+   "text": "کارگزاری بورس آثل",
+   "position": 18,
+   "method": "header:gazette_notice",
+   "attrs": {
+    "role_hint": "document_subject",
+    "national_id": "10101548510",
+    "registration_no": "111128",
+    "legal_form": "سهامی خاص"
+   }
+  },
+  {
+   "id": "doc_07.txt#8",
+   "doc": "doc_07.txt",
+   "type": "organisation",
+   "text": "موسسه حسابرسی آرمان راه برد",
+   "position": 373,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "10100643383",
+    "raw_span": "موسسه حسابرسی آرمان راه برد"
+   }
+  },
+  {
+   "id": "doc_07.txt#9",
+   "doc": "doc_07.txt",
+   "type": "organisation",
+   "text": "موسسه حسابرسی و خدمات مدیریت آرمان نوین رسیدگی",
+   "position": 448,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "10103013428",
+    "raw_span": "موسسه حسابرسی و خدمات مدیریت آرمان نوین رسیدگی"
+   }
+  },
+  {
+   "id": "doc_07.txt#10",
+   "doc": "doc_07.txt",
+   "type": "relation",
+   "text": "موسسه حسابرسی آرمان راه برد -> بازرس اصلی @ کارگزاری بورس آثل",
+   "position": 373,
+   "method": "relation:org_link:auditor",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "موسسه حسابرسی آرمان راه برد",
+    "subject_id": "10100643383",
+    "role_raw": "بازرس اصلی",
+    "role": "auditor_principal",
+    "object_name": "کارگزاری بورس آثل",
+    "object_id": "10101548510",
+    "date": "1394/10/23",
+    "date_kind": "decision"
+   }
+  },
+  {
+   "id": "doc_07.txt#11",
+   "doc": "doc_07.txt",
+   "type": "relation",
+   "text": "موسسه حسابرسی و خدمات مدیریت آرمان نوین رسیدگی -> بازرس علی البدل @ کارگزاری بورس آثل",
+   "position": 448,
+   "method": "relation:org_link:auditor",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "موسسه حسابرسی و خدمات مدیریت آرمان نوین رسیدگی",
+    "subject_id": "10103013428",
+    "role_raw": "بازرس علی البدل",
+    "role": "auditor_alternate",
+    "object_name": "کارگزاری بورس آثل",
+    "object_id": "10101548510",
+    "date": "1394/10/23",
+    "date_kind": "decision"
+   }
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "doc": "doc_08.pdf",
+ "format": "pdf",
+ "status": "ocr",
+ "kind": "ocr_registry_notice",
+ "text_length": 1309,
+ "notes": [
+  "no text layer; text from OCR (tesseract, fas): values unverified, spelling errors expected"
+ ],
+ "main_org": {
+  "name": "توسعه اقتصادی آرین شماره مکانیزه: 1003000901008623 و ی ما ره 0",
+  "form": null,
+  "id": "10320502919",
+  "reg": "399331"
+ },
+ "extractions": [
+  {
+   "id": "doc_08.pdf#1",
+   "doc": "doc_08.pdf",
+   "type": "date",
+   "text": "1399/13/32",
+   "position": 127,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1399/13/32",
+    "calendar": "jalali",
+    "label": "تاریخ وصول مدارک :",
+    "confidence": "low",
+    "source": "ocr"
+   }
+  },
+  {
+   "id": "doc_08.pdf#2",
+   "doc": "doc_08.pdf",
+   "type": "date",
+   "text": "1399/3/20",
+   "position": 521,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1399/03/20",
+    "calendar": "jalali",
+    "label": "عمومی فوق العاده مورخ",
+    "confidence": "low",
+    "source": "ocr"
+   }
+  },
+  {
+   "id": "doc_08.pdf#3",
+   "doc": "doc_08.pdf",
+   "type": "date",
+   "text": "1399/13/1",
+   "position": 852,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1399/13/01",
+    "calendar": "jalali",
+    "label": "گواهی شماره 111-112 مورخ",
+    "confidence": "low",
+    "source": "ocr"
+   }
+  },
+  {
+   "id": "doc_08.pdf#4",
+   "doc": "doc_08.pdf",
+   "type": "amount",
+   "text": "1200000000000 ریال",
+   "position": 618,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 1200000000000,
+    "unit": "rial",
+    "context": "سرمایه شرکت از مبلغ",
+    "value_rial": 1200000000000,
+    "confidence": "low",
+    "source": "ocr"
+   }
+  },
+  {
+   "id": "doc_08.pdf#5",
+   "doc": "doc_08.pdf",
+   "type": "amount",
+   "text": "2380000000000 ریال",
+   "position": 645,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 2380000000000,
+    "unit": "rial",
+    "context": "1200000000000 ریال به مبلغ",
+    "value_rial": 2380000000000,
+    "confidence": "low",
+    "source": "ocr"
+   }
+  },
+  {
+   "id": "doc_08.pdf#6",
+   "doc": "doc_08.pdf",
+   "type": "amount",
+   "text": "2380000000 سهم",
+   "position": 673,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 2380000000,
+    "unit": "shares",
+    "context": "2380000000000 ریال منقسم به",
+    "value_count": 2380000000,
+    "confidence": "low",
+    "source": "ocr"
+   }
+  },
+  {
+   "id": "doc_08.pdf#7",
+   "doc": "doc_08.pdf",
+   "type": "amount",
+   "text": "1000 ریالی",
+   "position": 688,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 1000,
+    "unit": "rial_per_share",
+    "context": "منقسم به 2380000000 سهم",
+    "confidence": "low",
+    "source": "ocr"
+   }
+  },
+  {
+   "id": "doc_08.pdf#8",
+   "doc": "doc_08.pdf",
+   "type": "amount",
+   "text": "20337029290 ریال",
+   "position": 804,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 20337029290,
+    "unit": "rial",
+    "context": "افزایش یافته و مبلغ",
+    "value_rial": 20337029290,
+    "confidence": "low",
+    "source": "ocr"
+   }
+  },
+  {
+   "id": "doc_08.pdf#9",
+   "doc": "doc_08.pdf",
+   "type": "organisation",
+   "text": "توسعه اقتصادی آرین شماره مکانیزه: 1003000901008623 و ی ما ره 0",
+   "position": 14,
+   "method": "header:ocr_registry_notice",
+   "attrs": {
+    "role_hint": "document_subject",
+    "national_id": "10320502919",
+    "registration_no": "399331",
+    "confidence": "low",
+    "source": "ocr"
+   }
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "doc": "doc_02.txt",
+ "format": "txt",
+ "status": "ok",
+ "kind": "gazette_notice",
+ "text_length": 1241,
+ "notes": [],
+ "main_org": {
+  "name": "کارگزاری توسعه معاملات کیان",
+  "form": "سهامی خاص",
+  "id": "10101548510",
+  "reg": "111128"
+ },
+ "extractions": [
+  {
+   "id": "doc_02.txt#1",
+   "doc": "doc_02.txt",
+   "type": "date",
+   "text": "1402/03/08",
+   "position": 1231,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1402/03/08",
+    "calendar": "jalali",
+    "label": "تهران — تاریخ انتشار"
+   }
+  },
+  {
+   "id": "doc_02.txt#2",
+   "doc": "doc_02.txt",
+   "type": "date",
+   "text": "31/01/1402",
+   "position": 244,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1402/01/31",
+    "calendar": "jalali",
+    "label": "صورتجلسه هیات مدیره مورخ"
+   }
+  },
+  {
+   "id": "doc_02.txt#3",
+   "doc": "doc_02.txt",
+   "type": "date",
+   "text": "09/02/1402",
+   "position": 284,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1402/02/09",
+    "calendar": "jalali",
+    "label": "مجوز شماره 125622/122 مورخ"
+   }
+  },
+  {
+   "id": "doc_02.txt#4",
+   "doc": "doc_02.txt",
+   "type": "date",
+   "text": "21/08/1403",
+   "position": 713,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1403/08/21",
+    "calendar": "jalali",
+    "label": "و مدیرعامل تا تاریخ"
+   }
+  },
+  {
+   "id": "doc_02.txt#5",
+   "doc": "doc_02.txt",
+   "type": "reference",
+   "text": "مجوز شماره 125622/122",
+   "position": 257,
+   "method": "regex:permit_no",
+   "attrs": {}
+  },
+  {
+   "id": "doc_02.txt#6",
+   "doc": "doc_02.txt",
+   "type": "reference",
+   "text": "روزنامه رسمی شماره 22772 تهران — تاریخ انتشار 1402/03/08",
+   "position": 1185,
+   "method": "regex:gazette_footer",
+   "attrs": {
+    "gazette_no": "22772",
+    "publication_date": "1402/03/08"
+   }
+  },
+  {
+   "id": "doc_02.txt#7",
+   "doc": "doc_02.txt",
+   "type": "organisation",
+   "text": "کارگزاری توسعه معاملات کیان",
+   "position": 18,
+   "method": "header:gazette_notice",
+   "attrs": {
+    "role_hint": "document_subject",
+    "national_id": "10101548510",
+    "registration_no": "111128",
+    "legal_form": "سهامی خاص"
+   }
+  },
+  {
+   "id": "doc_02.txt#8",
+   "doc": "doc_02.txt",
+   "type": "organisation",
+   "text": "گروه مالی کیان",
+   "position": 476,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "14005764521",
+    "legal_form": "سهامی عام",
+    "raw_span": "گروه مالی کیان (سهامی عام)"
+   }
+  },
+  {
+   "id": "doc_02.txt#9",
+   "doc": "doc_02.txt",
+   "type": "organisation",
+   "text": "گروه مالی گسترش سرمایه کیان",
+   "position": 607,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "14004547890",
+    "legal_form": "سهامی خاص",
+    "raw_span": "گروه مالی گسترش سرمایه کیان (سهامی خاص)"
+   }
+  },
+  {
+   "id": "doc_02.txt#10",
+   "doc": "doc_02.txt",
+   "type": "person",
+   "text": "مونا حاجی علی اصغر",
+   "position": 344,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "0066421888"
+   }
+  },
+  {
+   "id": "doc_02.txt#11",
+   "doc": "doc_02.txt",
+   "type": "person",
+   "text": "محمد رضا دم ثنا",
+   "position": 415,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "0014330202"
+   }
+  },
+  {
+   "id": "doc_02.txt#12",
+   "doc": "doc_02.txt",
+   "type": "person",
+   "text": "امیر وفایی",
+   "position": 552,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "0381928160"
+   }
+  },
+  {
+   "id": "doc_02.txt#13",
+   "doc": "doc_02.txt",
+   "type": "relation",
+   "text": "مونا حاجی علی اصغر -> رئیس هیات مدیره @ کارگزاری توسعه معاملات کیان",
+   "position": 344,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "مونا حاجی علی اصغر",
+    "person_code": "0066421888",
+    "role_raw": "رئیس هیات مدیره",
+    "role": "chair",
+    "target_name": "کارگزاری توسعه معاملات کیان",
+    "target_id": "10101548510",
+    "status": "current",
+    "date": "1402/01/31",
+    "date_kind": "decision",
+    "evidence": "به سمت رئیس هیات مدیره"
+   }
+  },
+  {
+   "id": "doc_02.txt#14",
+   "doc": "doc_02.txt",
+   "type": "relation",
+   "text": "محمد رضا دم ثنا -> عضو هیات مدیره @ کارگزاری توسعه معاملات کیان",
+   "position": 415,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "محمد رضا دم ثنا",
+    "person_code": "0014330202",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "کارگزاری توسعه معاملات کیان",
+    "target_id": "10101548510",
+    "represents_name": "گروه مالی کیان",
+    "represents_id": "14005764521",
+    "status": "current",
+    "date": "1402/01/31",
+    "date_kind": "decision",
+    "evidence": "به نمایندگی از گروه مالی کیان (سهامی عام) به شناسه ملی 14005764521 به سمت عضو هیات مدیره و"
+   }
+  },
+  {
+   "id": "doc_02.txt#15",
+   "doc": "doc_02.txt",
+   "type": "relation",
+   "text": "امیر وفایی -> نایب رئیس هیات مدیره @ کارگزاری توسعه معاملات کیان",
+   "position": 552,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "امیر وفایی",
+    "person_code": "0381928160",
+    "role_raw": "نایب رئیس هیات مدیره",
+    "role": "vice_chair",
+    "target_name": "کارگزاری توسعه معاملات کیان",
+    "target_id": "10101548510",
+    "represents_name": "گروه مالی گسترش سرمایه کیان",
+    "represents_id": "14004547890",
+    "status": "current",
+    "date": "1402/01/31",
+    "date_kind": "decision",
+    "evidence": "به نمایندگی از گروه مالی گسترش سرمایه کیان (سهامی خاص) به شناسه ملی 14004547890 نایب رئیس هیات مدیره و مدیرعامل تا تاریخ 21/08/1403انتخاب گردیدند . کلیه اسناد و اوراق بهادار و تعهدآور شرکت از قبیل چک,"
+   }
+  },
+  {
+   "id": "doc_02.txt#16",
+   "doc": "doc_02.txt",
+   "type": "relation",
+   "text": "امیر وفایی -> مدیرعامل @ کارگزاری توسعه معاملات کیان",
+   "position": 552,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "امیر وفایی",
+    "person_code": "0381928160",
+    "role_raw": "مدیرعامل",
+    "role": "ceo",
+    "target_name": "کارگزاری توسعه معاملات کیان",
+    "target_id": "10101548510",
+    "represents_name": "گروه مالی گسترش سرمایه کیان",
+    "represents_id": "14004547890",
+    "status": "current",
+    "date": "1402/01/31",
+    "date_kind": "decision",
+    "evidence": "به نمایندگی از گروه مالی گسترش سرمایه کیان (سهامی خاص) به شناسه ملی 14004547890 نایب رئیس هیات مدیره و مدیرعامل تا تاریخ 21/08/1403انتخاب گردیدند . کلیه اسناد و اوراق بهادار و تعهدآور شرکت از قبیل چک,"
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "doc": "doc_16.pdf",
+ "format": "pdf",
+ "status": "ok",
+ "kind": "codal_ceo_change",
+ "text_length": 347,
+ "notes": [],
+ "main_org": {
+  "name": "گروه پتروشیمی تابان فردا",
+  "symbol": "تابان"
+ },
+ "extractions": [
+  {
+   "id": "doc_16.pdf#1",
+   "doc": "doc_16.pdf",
+   "type": "date",
+   "text": "1403/05/13",
+   "position": 150,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1403/05/13",
+    "calendar": "jalali",
+    "label": "مطابق صورتجلسه هیاتمدیره مورخ"
+   }
+  },
+  {
+   "id": "doc_16.pdf#2",
+   "doc": "doc_16.pdf",
+   "type": "organisation",
+   "text": "گروه پتروشیمی تابان فردا",
+   "position": 60,
+   "method": "header:codal_ceo_change",
+   "attrs": {
+    "role_hint": "document_subject",
+    "symbol": "تابان"
+   }
+  },
+  {
+   "id": "doc_16.pdf#3",
+   "doc": "doc_16.pdf",
+   "type": "person",
+   "text": "امیر قرنلی",
+   "position": "table1.row0",
+   "method": "table:ceo_row",
+   "attrs": {
+    "national_code": "0074788892"
+   }
+  },
+  {
+   "id": "doc_16.pdf#4",
+   "doc": "doc_16.pdf",
+   "type": "relation",
+   "text": "امیر قرنلی -> مدیرعامل @ گروه پتروشیمی تابان فردا",
+   "position": "table1.row0",
+   "method": "relation:person_role:table",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "امیر قرنلی",
+    "person_code": "0074788892",
+    "role_raw": "مدیرعامل",
+    "role": "ceo",
+    "target_name": "گروه پتروشیمی تابان فردا",
+    "status": "new",
+    "date": "1403/05/13",
+    "date_kind": "board_meeting",
+    "evidence": "مدیریت مالی | کارشناسی ارشد | 0074788892 | امیر قرنلی"
+   }
+  }
+ ]
+}

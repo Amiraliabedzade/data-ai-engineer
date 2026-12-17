@@ -1,0 +1,70 @@
+{
+ "doc": "doc_06.pdf",
+ "format": "pdf",
+ "status": "ok",
+ "kind": "codal_ceo_change",
+ "text_length": 352,
+ "notes": [],
+ "main_org": {
+  "name": "پخش دارویی اکسیر",
+  "symbol": "داکسیر"
+ },
+ "extractions": [
+  {
+   "id": "doc_06.pdf#1",
+   "doc": "doc_06.pdf",
+   "type": "date",
+   "text": "1403/10/22",
+   "position": 151,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1403/10/22",
+    "calendar": "jalali",
+    "label": "مطابق صورتجلسه هیاتمدیره مورخ"
+   }
+  },
+  {
+   "id": "doc_06.pdf#2",
+   "doc": "doc_06.pdf",
+   "type": "organisation",
+   "text": "پخش دارویی اکسیر",
+   "position": 60,
+   "method": "header:codal_ceo_change",
+   "attrs": {
+    "role_hint": "document_subject",
+    "symbol": "داکسیر"
+   }
+  },
+  {
+   "id": "doc_06.pdf#3",
+   "doc": "doc_06.pdf",
+   "type": "person",
+   "text": "محمدمهدی رمضانی پور",
+   "position": "table1.row0",
+   "method": "table:ceo_row",
+   "attrs": {
+    "national_code": "0010104623"
+   }
+  },
+  {
+   "id": "doc_06.pdf#4",
+   "doc": "doc_06.pdf",
+   "type": "relation",
+   "text": "محمدمهدی رمضانی پور -> مدیرعامل @ پخش دارویی اکسیر",
+   "position": "table1.row0",
+   "method": "relation:person_role:table",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "محمدمهدی رمضانی پور",
+    "person_code": "0010104623",
+    "role_raw": "مدیرعامل",
+    "role": "ceo",
+    "target_name": "پخش دارویی اکسیر",
+    "status": "new",
+    "date": "1403/10/22",
+    "date_kind": "board_meeting",
+    "evidence": "مدیریت | کارشناسی ارشد | 0010104623 | محمدمهدی رمضانی پور"
+   }
+  }
+ ]
+}

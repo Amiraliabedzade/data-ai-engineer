@@ -1,0 +1,144 @@
+{
+ "doc": "doc_10.txt",
+ "format": "txt",
+ "status": "ok",
+ "kind": "gazette_notice",
+ "text_length": 544,
+ "notes": [],
+ "main_org": {
+  "name": "کارگزاری بورس اثل",
+  "form": "سهامی خاص",
+  "id": "10101548510",
+  "reg": "111128"
+ },
+ "extractions": [
+  {
+   "id": "doc_10.txt#1",
+   "doc": "doc_10.txt",
+   "type": "date",
+   "text": "1393/04/31",
+   "position": 534,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1393/04/31",
+    "calendar": "jalali",
+    "label": "تهران — تاریخ انتشار"
+   }
+  },
+  {
+   "id": "doc_10.txt#2",
+   "doc": "doc_10.txt",
+   "type": "date",
+   "text": "28/10/92",
+   "position": 138,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1392/10/28",
+    "calendar": "jalali",
+    "label": "عمومی عادی سالیانه مورخ"
+   }
+  },
+  {
+   "id": "doc_10.txt#3",
+   "doc": "doc_10.txt",
+   "type": "date",
+   "text": "31/6/92",
+   "position": 214,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1392/06/31",
+    "calendar": "jalali",
+    "label": "سال مالی منتهی به"
+   }
+  },
+  {
+   "id": "doc_10.txt#4",
+   "doc": "doc_10.txt",
+   "type": "reference",
+   "text": "روزنامه رسمی شماره 20207 تهران — تاریخ انتشار 1393/04/31",
+   "position": 488,
+   "method": "regex:gazette_footer",
+   "attrs": {
+    "gazette_no": "20207",
+    "publication_date": "1393/04/31"
+   }
+  },
+  {
+   "id": "doc_10.txt#5",
+   "doc": "doc_10.txt",
+   "type": "organisation",
+   "text": "کارگزاری بورس اثل",
+   "position": 18,
+   "method": "header:gazette_notice",
+   "attrs": {
+    "role_hint": "document_subject",
+    "national_id": "10101548510",
+    "registration_no": "111128",
+    "legal_form": "سهامی خاص"
+   }
+  },
+  {
+   "id": "doc_10.txt#6",
+   "doc": "doc_10.txt",
+   "type": "organisation",
+   "text": "موسسه حسابرسی هشیار ممیز",
+   "position": 232,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "10100439645",
+    "raw_span": "موسسه حسابرسی هشیار ممیز"
+   }
+  },
+  {
+   "id": "doc_10.txt#7",
+   "doc": "doc_10.txt",
+   "type": "person",
+   "text": "مظفر شفیعی",
+   "position": 286,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "1260776471"
+   }
+  },
+  {
+   "id": "doc_10.txt#8",
+   "doc": "doc_10.txt",
+   "type": "relation",
+   "text": "مظفر شفیعی -> بازرس علی البدل شرکت @ کارگزاری بورس اثل",
+   "position": 286,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "مظفر شفیعی",
+    "person_code": "1260776471",
+    "role_raw": "بازرس علی البدل شرکت",
+    "role": "auditor_alternate",
+    "target_name": "کارگزاری بورس اثل",
+    "target_id": "10101548510",
+    "status": "current",
+    "date": "1392/10/28",
+    "date_kind": "decision",
+    "evidence": "بعنوان بازرس علی البدل شرکت برای مدت یک سال مالی انتخاب گردیدند. روزنامه کثیرالانتشار اطلاعات جهت درج آگهی های شرکت تعیین شد. پ1852491 اداره ثبت شرکتها و موسسات غیرتجاری  روزنامه رسمی شماره 20207 تهرا"
+   }
+  },
+  {
+   "id": "doc_10.txt#9",
+   "doc": "doc_10.txt",
+   "type": "relation",
+   "text": "موسسه حسابرسی هشیار ممیز -> بازرس اصلی @ کارگزاری بورس اثل",
+   "position": 232,
+   "method": "relation:org_link:auditor",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "موسسه حسابرسی هشیار ممیز",
+    "subject_id": "10100439645",
+    "role_raw": "بازرس اصلی",
+    "role": "auditor_principal",
+    "object_name": "کارگزاری بورس اثل",
+    "object_id": "10101548510",
+    "date": "1392/10/28",
+    "date_kind": "decision"
+   }
+  }
+ ]
+}

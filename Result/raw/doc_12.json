@@ -1,0 +1,91 @@
+{
+ "doc": "doc_12.pdf",
+ "format": "pdf",
+ "status": "ok",
+ "kind": "codal_disclosure_amendment",
+ "text_length": 658,
+ "notes": [],
+ "main_org": {
+  "name": "گروه پتروشیمی تابان فردا",
+  "symbol": "تابان"
+ },
+ "extractions": [
+  {
+   "id": "doc_12.pdf#1",
+   "doc": "doc_12.pdf",
+   "type": "date",
+   "text": "1406/02/31",
+   "position": 157,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1406/02/31",
+    "calendar": "jalali",
+    "label": "سال مالی منتهی به:"
+   }
+  },
+  {
+   "id": "doc_12.pdf#2",
+   "doc": "doc_12.pdf",
+   "type": "date",
+   "text": "1405/08/24",
+   "position": 309,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1405/08/24",
+    "calendar": "jalali",
+    "label": "موضوع افشاء: تاریخ تغییرات"
+   }
+  },
+  {
+   "id": "doc_12.pdf#3",
+   "doc": "doc_12.pdf",
+   "type": "date",
+   "text": "1405/08/24",
+   "position": 339,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1405/08/24",
+    "calendar": "jalali",
+    "label": "1405/08/24 تاریخ اطلاعیه قبلی"
+   }
+  },
+  {
+   "id": "doc_12.pdf#4",
+   "doc": "doc_12.pdf",
+   "type": "amount",
+   "text": "سرمایه ثبت شده: 300000000",
+   "position": 36,
+   "method": "regex:codal_capital",
+   "attrs": {
+    "value": 300000000,
+    "unit": "unspecified (Codal field)",
+    "context": "registered"
+   }
+  },
+  {
+   "id": "doc_12.pdf#5",
+   "doc": "doc_12.pdf",
+   "type": "amount",
+   "text": "سرمایه ثبت نشده: 0",
+   "position": 74,
+   "method": "regex:codal_capital",
+   "attrs": {
+    "value": 0,
+    "unit": "unspecified (Codal field)",
+    "context": "unregistered"
+   }
+  },
+  {
+   "id": "doc_12.pdf#6",
+   "doc": "doc_12.pdf",
+   "type": "organisation",
+   "text": "گروه پتروشیمی تابان فردا",
+   "position": 11,
+   "method": "header:codal_disclosure_amendment",
+   "attrs": {
+    "role_hint": "document_subject",
+    "symbol": "تابان"
+   }
+  }
+ ]
+}

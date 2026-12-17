@@ -1,0 +1,601 @@
+{
+ "doc": "doc_15.pdf",
+ "format": "pdf",
+ "status": "ok",
+ "kind": "codal_agm_summary",
+ "text_length": 3733,
+ "notes": [],
+ "main_org": {
+  "name": "سرمایه گذاری آتیه اندیشان مس",
+  "symbol": "وندیش"
+ },
+ "extractions": [
+  {
+   "id": "doc_15.pdf#1",
+   "doc": "doc_15.pdf",
+   "type": "date",
+   "text": "1400/12/29",
+   "position": 178,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1400/12/29",
+    "calendar": "jalali",
+    "label": "سال مالی منتهی به"
+   }
+  },
+  {
+   "id": "doc_15.pdf#2",
+   "doc": "doc_15.pdf",
+   "type": "date",
+   "text": "1400/09/10",
+   "position": 294,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1400/09/10",
+    "calendar": "jalali",
+    "label": "آگهی منتشره در تاریخ"
+   }
+  },
+  {
+   "id": "doc_15.pdf#3",
+   "doc": "doc_15.pdf",
+   "type": "date",
+   "text": "1400/09/21",
+   "position": 384,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1400/09/21",
+    "calendar": "jalali",
+    "label": "14:00 روز یکشنبه مورخ"
+   }
+  },
+  {
+   "id": "doc_15.pdf#4",
+   "doc": "doc_15.pdf",
+   "type": "date",
+   "text": "1400/12/29",
+   "position": 3636,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1400/12/29",
+    "calendar": "jalali",
+    "label": "عادی سالیانه منتهی به"
+   }
+  },
+  {
+   "id": "doc_15.pdf#5",
+   "doc": "doc_15.pdf",
+   "type": "date",
+   "text": "10/09/1400",
+   "position": 1794,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1400/09/10",
+    "calendar": "jalali",
+    "label": "نامه شماره 7217/1400 مورخ"
+   }
+  },
+  {
+   "id": "doc_15.pdf#6",
+   "doc": "doc_15.pdf",
+   "type": "date",
+   "text": "21/09/1400",
+   "position": 2068,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1400/09/21",
+    "calendar": "jalali",
+    "label": "14 روز یکشنبه مورخ"
+   }
+  },
+  {
+   "id": "doc_15.pdf#7",
+   "doc": "doc_15.pdf",
+   "type": "date",
+   "text": "16/08/1400",
+   "position": 2864,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1400/08/16",
+    "calendar": "jalali",
+    "label": "مجوز شماره 160855/121 مورخ"
+   }
+  },
+  {
+   "id": "doc_15.pdf#8",
+   "doc": "doc_15.pdf",
+   "type": "amount",
+   "text": "4.000 میلیارد ریال",
+   "position": 2949,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 4000,
+    "unit": "rial",
+    "multiplier_word": "میلیارد",
+    "context": "سود انباشته از مبلغ",
+    "value_rial": 4000000000000
+   }
+  },
+  {
+   "id": "doc_15.pdf#9",
+   "doc": "doc_15.pdf",
+   "type": "amount",
+   "text": "5.000 میلیارد ریال",
+   "position": 2976,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 5000,
+    "unit": "rial",
+    "multiplier_word": "میلیارد",
+    "context": "میلیارد ریال به مبلغ",
+    "value_rial": 5000000000000
+   }
+  },
+  {
+   "id": "doc_15.pdf#10",
+   "doc": "doc_15.pdf",
+   "type": "amount",
+   "text": "0%",
+   "position": 649,
+   "method": "regex:percent",
+   "attrs": {
+    "value": 0.0,
+    "unit": "percent",
+    "context": "شرکت یارانه مس 200"
+   }
+  },
+  {
+   "id": "doc_15.pdf#11",
+   "doc": "doc_15.pdf",
+   "type": "amount",
+   "text": "0%",
+   "position": 689,
+   "method": "regex:percent",
+   "attrs": {
+    "value": 0.0,
+    "unit": "percent",
+    "context": "مهندسی کانی مس 1333"
+   }
+  },
+  {
+   "id": "doc_15.pdf#12",
+   "doc": "doc_15.pdf",
+   "type": "amount",
+   "text": "0%",
+   "position": 722,
+   "method": "regex:percent",
+   "attrs": {
+    "value": 0.0,
+    "unit": "percent",
+    "context": "اطلس مس کویر 1333"
+   }
+  },
+  {
+   "id": "doc_15.pdf#13",
+   "doc": "doc_15.pdf",
+   "type": "amount",
+   "text": "0%",
+   "position": 772,
+   "method": "regex:percent",
+   "attrs": {
+    "value": 0.0,
+    "unit": "percent",
+    "context": "و فلزات غیرآهنی 1333"
+   }
+  },
+  {
+   "id": "doc_15.pdf#14",
+   "doc": "doc_15.pdf",
+   "type": "amount",
+   "text": "20.01%",
+   "position": 808,
+   "method": "regex:percent",
+   "attrs": {
+    "value": 20.01,
+    "unit": "percent",
+    "context": "گذاری مس سرچشمه 800200000"
+   }
+  },
+  {
+   "id": "doc_15.pdf#15",
+   "doc": "doc_15.pdf",
+   "type": "amount",
+   "text": "79.99%",
+   "position": 872,
+   "method": "regex:percent",
+   "attrs": {
+    "value": 79.99,
+    "unit": "percent",
+    "context": "صنایع مس ایران 3199795801"
+   }
+  },
+  {
+   "id": "doc_15.pdf#16",
+   "doc": "doc_15.pdf",
+   "type": "amount",
+   "text": "100%",
+   "position": 895,
+   "method": "regex:percent",
+   "attrs": {
+    "value": 100.0,
+    "unit": "percent",
+    "context": "3199795801 79.99% جمع: 4000000000"
+   }
+  },
+  {
+   "id": "doc_15.pdf#17",
+   "doc": "doc_15.pdf",
+   "type": "reference",
+   "text": "مجوز شماره 160855/121",
+   "position": 2837,
+   "method": "regex:permit_no",
+   "attrs": {}
+  },
+  {
+   "id": "doc_15.pdf#18",
+   "doc": "doc_15.pdf",
+   "type": "organisation",
+   "text": "سرمایه گذاری آتیه اندیشان مس",
+   "position": 43,
+   "method": "header:codal_agm_summary",
+   "attrs": {
+    "role_hint": "document_subject",
+    "symbol": "وندیش"
+   }
+  },
+  {
+   "id": "doc_15.pdf#19",
+   "doc": "doc_15.pdf",
+   "type": "person",
+   "text": "محمد اسفندیار",
+   "position": 2209,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "6599641504"
+   }
+  },
+  {
+   "id": "doc_15.pdf#20",
+   "doc": "doc_15.pdf",
+   "type": "person",
+   "text": "سلمان منظری توکلی",
+   "position": 2334,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "3131533102"
+   }
+  },
+  {
+   "id": "doc_15.pdf#21",
+   "doc": "doc_15.pdf",
+   "type": "person",
+   "text": "مهرداد رضایی زاده",
+   "position": 2438,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "3051148075"
+   }
+  },
+  {
+   "id": "doc_15.pdf#22",
+   "doc": "doc_15.pdf",
+   "type": "person",
+   "text": "عبداله شیرمحمدپور گرجانی",
+   "position": 2548,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "1461343135"
+   }
+  },
+  {
+   "id": "doc_15.pdf#23",
+   "doc": "doc_15.pdf",
+   "type": "person",
+   "text": "عبداله شیرمحمد پور گرجانی",
+   "position": 3143,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "1461343135"
+   }
+  },
+  {
+   "id": "doc_15.pdf#24",
+   "doc": "doc_15.pdf",
+   "type": "person",
+   "text": "محمد اسفندیار",
+   "position": 1023,
+   "method": "regex:agm_officer_list",
+   "attrs": {}
+  },
+  {
+   "id": "doc_15.pdf#25",
+   "doc": "doc_15.pdf",
+   "type": "relation",
+   "text": "محمد اسفندیار -> رئیس مجمع @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 1023,
+   "method": "relation:person_role:agm_officer_list",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "محمد اسفندیار",
+    "person_code": "6599641504",
+    "role_raw": "رئیس مجمع",
+    "role": "agm_chair",
+    "target_name": "سرمایه گذاری آتیه اندیشان مس",
+    "represents_name": "موسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران",
+    "status": "current",
+    "date": "1400/09/21",
+    "date_kind": "agm",
+    "evidence": "آقای/خانم محمد اسفندیار به عنوان رئیس مجمع"
+   }
+  },
+  {
+   "id": "doc_15.pdf#26",
+   "doc": "doc_15.pdf",
+   "type": "person",
+   "text": "سلمان منظری توکلی",
+   "position": 1066,
+   "method": "regex:agm_officer_list",
+   "attrs": {}
+  },
+  {
+   "id": "doc_15.pdf#27",
+   "doc": "doc_15.pdf",
+   "type": "relation",
+   "text": "سلمان منظری توکلی -> ناظر مجمع @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 1066,
+   "method": "relation:person_role:agm_officer_list",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "سلمان منظری توکلی",
+    "person_code": "3131533102",
+    "role_raw": "ناظر مجمع",
+    "role": "agm_observer",
+    "target_name": "سرمایه گذاری آتیه اندیشان مس",
+    "represents_name": "شرکت سرمایه گذاری مس سرچشمه",
+    "status": "current",
+    "date": "1400/09/21",
+    "date_kind": "agm",
+    "evidence": "آقای/خانم سلمان منظری توکلی به عنوان ناظر مجمع"
+   }
+  },
+  {
+   "id": "doc_15.pdf#28",
+   "doc": "doc_15.pdf",
+   "type": "person",
+   "text": "مهرداد رضایی زاده",
+   "position": 1113,
+   "method": "regex:agm_officer_list",
+   "attrs": {}
+  },
+  {
+   "id": "doc_15.pdf#29",
+   "doc": "doc_15.pdf",
+   "type": "relation",
+   "text": "مهرداد رضایی زاده -> ناظر مجمع @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 1113,
+   "method": "relation:person_role:agm_officer_list",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "مهرداد رضایی زاده",
+    "person_code": "3051148075",
+    "role_raw": "ناظر مجمع",
+    "role": "agm_observer",
+    "target_name": "سرمایه گذاری آتیه اندیشان مس",
+    "represents_name": "شرکت خدماتی اطلس مس کویر",
+    "status": "current",
+    "date": "1400/09/21",
+    "date_kind": "agm",
+    "evidence": "آقای/خانم مهرداد رضایی زاده به عنوان ناظر مجمع"
+   }
+  },
+  {
+   "id": "doc_15.pdf#30",
+   "doc": "doc_15.pdf",
+   "type": "person",
+   "text": "عبداله شیرمحمد پور گرجانی",
+   "position": 1160,
+   "method": "regex:agm_officer_list",
+   "attrs": {}
+  },
+  {
+   "id": "doc_15.pdf#31",
+   "doc": "doc_15.pdf",
+   "type": "relation",
+   "text": "عبداله شیرمحمد پور گرجانی -> منشی مجمع @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 1160,
+   "method": "relation:person_role:agm_officer_list",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "عبداله شیرمحمد پور گرجانی",
+    "person_code": "1461343135",
+    "role_raw": "منشی مجمع",
+    "role": "agm_secretary",
+    "target_name": "سرمایه گذاری آتیه اندیشان مس",
+    "status": "current",
+    "date": "1400/09/21",
+    "date_kind": "agm",
+    "evidence": "آقای/خانم عبداله شیرمحمد پور گرجانی به عنوان منشی مجمع"
+   }
+  },
+  {
+   "id": "doc_15.pdf#32",
+   "doc": "doc_15.pdf",
+   "type": "organisation",
+   "text": "شرکت یارانه مس",
+   "position": 630,
+   "method": "regex:shareholder_row",
+   "attrs": {
+    "role_hint": "shareholder"
+   }
+  },
+  {
+   "id": "doc_15.pdf#33",
+   "doc": "doc_15.pdf",
+   "type": "relation",
+   "text": "شرکت یارانه مس -> shareholder @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 630,
+   "method": "relation:org_link:shareholder",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "شرکت یارانه مس",
+    "role_raw": "سهامدار",
+    "role": "shareholder",
+    "object_name": "سرمایه گذاری آتیه اندیشان مس",
+    "shares": 200,
+    "percent": 0.0,
+    "date": "1400/09/21",
+    "date_kind": "agm"
+   }
+  },
+  {
+   "id": "doc_15.pdf#34",
+   "doc": "doc_15.pdf",
+   "type": "organisation",
+   "text": "شرکت خدمات فنی و مهندسی کانی مس",
+   "position": 652,
+   "method": "regex:shareholder_row",
+   "attrs": {
+    "role_hint": "shareholder"
+   }
+  },
+  {
+   "id": "doc_15.pdf#35",
+   "doc": "doc_15.pdf",
+   "type": "relation",
+   "text": "شرکت خدمات فنی و مهندسی کانی مس -> shareholder @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 652,
+   "method": "relation:org_link:shareholder",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "شرکت خدمات فنی و مهندسی کانی مس",
+    "role_raw": "سهامدار",
+    "role": "shareholder",
+    "object_name": "سرمایه گذاری آتیه اندیشان مس",
+    "shares": 1333,
+    "percent": 0.0,
+    "date": "1400/09/21",
+    "date_kind": "agm"
+   }
+  },
+  {
+   "id": "doc_15.pdf#36",
+   "doc": "doc_15.pdf",
+   "type": "organisation",
+   "text": "شرکت خدماتی اطلس مس کویر",
+   "position": 692,
+   "method": "regex:shareholder_row",
+   "attrs": {
+    "role_hint": "shareholder"
+   }
+  },
+  {
+   "id": "doc_15.pdf#37",
+   "doc": "doc_15.pdf",
+   "type": "relation",
+   "text": "شرکت خدماتی اطلس مس کویر -> shareholder @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 692,
+   "method": "relation:org_link:shareholder",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "شرکت خدماتی اطلس مس کویر",
+    "role_raw": "سهامدار",
+    "role": "shareholder",
+    "object_name": "سرمایه گذاری آتیه اندیشان مس",
+    "shares": 1333,
+    "percent": 0.0,
+    "date": "1400/09/21",
+    "date_kind": "agm"
+   }
+  },
+  {
+   "id": "doc_15.pdf#38",
+   "doc": "doc_15.pdf",
+   "type": "organisation",
+   "text": "شرکت خدمات بازرگانی معادن و فلزات غیرآهنی",
+   "position": 725,
+   "method": "regex:shareholder_row",
+   "attrs": {
+    "role_hint": "shareholder"
+   }
+  },
+  {
+   "id": "doc_15.pdf#39",
+   "doc": "doc_15.pdf",
+   "type": "relation",
+   "text": "شرکت خدمات بازرگانی معادن و فلزات غیرآهنی -> shareholder @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 725,
+   "method": "relation:org_link:shareholder",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "شرکت خدمات بازرگانی معادن و فلزات غیرآهنی",
+    "role_raw": "سهامدار",
+    "role": "shareholder",
+    "object_name": "سرمایه گذاری آتیه اندیشان مس",
+    "shares": 1333,
+    "percent": 0.0,
+    "date": "1400/09/21",
+    "date_kind": "agm"
+   }
+  },
+  {
+   "id": "doc_15.pdf#40",
+   "doc": "doc_15.pdf",
+   "type": "organisation",
+   "text": "سرمایه گذاری مس سرچشمه",
+   "position": 775,
+   "method": "regex:shareholder_row",
+   "attrs": {
+    "role_hint": "shareholder"
+   }
+  },
+  {
+   "id": "doc_15.pdf#41",
+   "doc": "doc_15.pdf",
+   "type": "relation",
+   "text": "سرمایه گذاری مس سرچشمه -> shareholder @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 775,
+   "method": "relation:org_link:shareholder",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "سرمایه گذاری مس سرچشمه",
+    "role_raw": "سهامدار",
+    "role": "shareholder",
+    "object_name": "سرمایه گذاری آتیه اندیشان مس",
+    "shares": 800200000,
+    "percent": 20.01,
+    "date": "1400/09/21",
+    "date_kind": "agm"
+   }
+  },
+  {
+   "id": "doc_15.pdf#42",
+   "doc": "doc_15.pdf",
+   "type": "organisation",
+   "text": "موسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران",
+   "position": 815,
+   "method": "regex:shareholder_row",
+   "attrs": {
+    "role_hint": "shareholder"
+   }
+  },
+  {
+   "id": "doc_15.pdf#43",
+   "doc": "doc_15.pdf",
+   "type": "relation",
+   "text": "موسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران -> shareholder @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 815,
+   "method": "relation:org_link:shareholder",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "موسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران",
+    "role_raw": "سهامدار",
+    "role": "shareholder",
+    "object_name": "سرمایه گذاری آتیه اندیشان مس",
+    "shares": 3199795801,
+    "percent": 79.99,
+    "date": "1400/09/21",
+    "date_kind": "agm"
+   }
+  }
+ ]
+}

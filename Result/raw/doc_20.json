@@ -1,0 +1,343 @@
+{
+ "doc": "doc_20.txt",
+ "format": "txt",
+ "status": "ok",
+ "kind": "gazette_notice",
+ "text_length": 1214,
+ "notes": [],
+ "main_org": {
+  "name": "سرمایه گذاری آتیه اندیشان مس",
+  "form": "سهامی خاص",
+  "id": "10102835234",
+  "reg": "242818"
+ },
+ "extractions": [
+  {
+   "id": "doc_20.txt#1",
+   "doc": "doc_20.txt",
+   "type": "date",
+   "text": "1393/04/16",
+   "position": 1204,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1393/04/16",
+    "calendar": "jalali",
+    "label": "تهران — تاریخ انتشار"
+   }
+  },
+  {
+   "id": "doc_20.txt#2",
+   "doc": "doc_20.txt",
+   "type": "date",
+   "text": "5/09/1392",
+   "position": 132,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1392/09/05",
+    "calendar": "jalali",
+    "label": "صورتجلسه هیات مدیره مورخ"
+   }
+  },
+  {
+   "id": "doc_20.txt#3",
+   "doc": "doc_20.txt",
+   "type": "date",
+   "text": "17/02/1393",
+   "position": 171,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1393/02/17",
+    "calendar": "jalali",
+    "label": "مجوز شماره 266928/121 مورخ"
+   }
+  },
+  {
+   "id": "doc_20.txt#4",
+   "doc": "doc_20.txt",
+   "type": "reference",
+   "text": "مجوز شماره 266928/121",
+   "position": 144,
+   "method": "regex:permit_no",
+   "attrs": {}
+  },
+  {
+   "id": "doc_20.txt#5",
+   "doc": "doc_20.txt",
+   "type": "reference",
+   "text": "روزنامه رسمی شماره 20195 تهران — تاریخ انتشار 1393/04/16",
+   "position": 1158,
+   "method": "regex:gazette_footer",
+   "attrs": {
+    "gazette_no": "20195",
+    "publication_date": "1393/04/16"
+   }
+  },
+  {
+   "id": "doc_20.txt#6",
+   "doc": "doc_20.txt",
+   "type": "organisation",
+   "text": "سرمایه گذاری آتیه اندیشان مس",
+   "position": 18,
+   "method": "header:gazette_notice",
+   "attrs": {
+    "role_hint": "document_subject",
+    "national_id": "10102835234",
+    "registration_no": "242818",
+    "legal_form": "سهامی خاص"
+   }
+  },
+  {
+   "id": "doc_20.txt#7",
+   "doc": "doc_20.txt",
+   "type": "organisation",
+   "text": "مؤسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران",
+   "position": 353,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "10630025764",
+    "raw_span": "مؤسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران"
+   }
+  },
+  {
+   "id": "doc_20.txt#8",
+   "doc": "doc_20.txt",
+   "type": "organisation",
+   "text": "شرکت خدمات بازرگانی یارانه مس",
+   "position": 497,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "10630111418",
+    "raw_span": "شرکت خدمات بازرگانی یارانه مس"
+   }
+  },
+  {
+   "id": "doc_20.txt#9",
+   "doc": "doc_20.txt",
+   "type": "organisation",
+   "text": "شرکت خدمات بازرگانی معادن و فلزات غیر آهنی",
+   "position": 619,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "10101344606",
+    "raw_span": "شرکت خدمات بازرگانی معادن و فلزات غیر آهنی"
+   }
+  },
+  {
+   "id": "doc_20.txt#10",
+   "doc": "doc_20.txt",
+   "type": "organisation",
+   "text": "شرکت سرمایه گذاری مس سرچشمه",
+   "position": 752,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "10860513778",
+    "raw_span": "شرکت سرمایه گذاری مس سرچشمه"
+   }
+  },
+  {
+   "id": "doc_20.txt#11",
+   "doc": "doc_20.txt",
+   "type": "organisation",
+   "text": "شرکت خدمات فنی و مهندسی صنایع و معادن کانی مس",
+   "position": 871,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "10630124147",
+    "raw_span": "شرکت خدمات فنی و مهندسی صنایع و معادن کانی مس"
+   }
+  },
+  {
+   "id": "doc_20.txt#12",
+   "doc": "doc_20.txt",
+   "type": "person",
+   "text": "محمد جواد شیخ",
+   "position": 279,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "0491299230"
+   }
+  },
+  {
+   "id": "doc_20.txt#13",
+   "doc": "doc_20.txt",
+   "type": "person",
+   "text": "آرمان اسدی",
+   "position": 421,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "2990637761"
+   }
+  },
+  {
+   "id": "doc_20.txt#14",
+   "doc": "doc_20.txt",
+   "type": "person",
+   "text": "محمود خا قانی",
+   "position": 549,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "4431448829"
+   }
+  },
+  {
+   "id": "doc_20.txt#15",
+   "doc": "doc_20.txt",
+   "type": "person",
+   "text": "فرهاد زمانی",
+   "position": 684,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "4650360013"
+   }
+  },
+  {
+   "id": "doc_20.txt#16",
+   "doc": "doc_20.txt",
+   "type": "person",
+   "text": "منصور سلطانی",
+   "position": 802,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "0035385121"
+   }
+  },
+  {
+   "id": "doc_20.txt#17",
+   "doc": "doc_20.txt",
+   "type": "relation",
+   "text": "محمد جواد شیخ -> رئیس هیات مدیره @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 279,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "محمد جواد شیخ",
+    "person_code": "0491299230",
+    "role_raw": "رئیس هیات مدیره",
+    "role": "chair",
+    "target_name": "سرمایه گذاری آتیه اندیشان مس",
+    "target_id": "10102835234",
+    "represents_name": "مؤسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران",
+    "represents_id": "10630025764",
+    "status": "current",
+    "date": "1392/09/05",
+    "date_kind": "decision",
+    "evidence": "به سمت رئیس هیات مدیره به نمایندگی از مؤسسه صندوق بازنشستگی شرکت ملی صنایع مس ایران شماره ملی 10630025764"
+   }
+  },
+  {
+   "id": "doc_20.txt#18",
+   "doc": "doc_20.txt",
+   "type": "relation",
+   "text": "آرمان اسدی -> نایب رئیس @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 421,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "آرمان اسدی",
+    "person_code": "2990637761",
+    "role_raw": "نایب رئیس",
+    "role": "vice_chair",
+    "target_name": "سرمایه گذاری آتیه اندیشان مس",
+    "target_id": "10102835234",
+    "represents_name": "شرکت خدمات بازرگانی یارانه مس",
+    "represents_id": "10630111418",
+    "status": "current",
+    "date": "1392/09/05",
+    "date_kind": "decision",
+    "evidence": "به سمت نایب رئیس و مدیرعامل به نمایندگی از شرکت خدمات بازرگانی یارانه مس شماره ملی 10630111418"
+   }
+  },
+  {
+   "id": "doc_20.txt#19",
+   "doc": "doc_20.txt",
+   "type": "relation",
+   "text": "آرمان اسدی -> مدیرعامل @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 421,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "آرمان اسدی",
+    "person_code": "2990637761",
+    "role_raw": "مدیرعامل",
+    "role": "ceo",
+    "target_name": "سرمایه گذاری آتیه اندیشان مس",
+    "target_id": "10102835234",
+    "represents_name": "شرکت خدمات بازرگانی یارانه مس",
+    "represents_id": "10630111418",
+    "status": "current",
+    "date": "1392/09/05",
+    "date_kind": "decision",
+    "evidence": "به سمت نایب رئیس و مدیرعامل به نمایندگی از شرکت خدمات بازرگانی یارانه مس شماره ملی 10630111418"
+   }
+  },
+  {
+   "id": "doc_20.txt#20",
+   "doc": "doc_20.txt",
+   "type": "relation",
+   "text": "محمود خا قانی -> عضو هیات مدیره @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 549,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "محمود خا قانی",
+    "person_code": "4431448829",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "سرمایه گذاری آتیه اندیشان مس",
+    "target_id": "10102835234",
+    "represents_name": "شرکت خدمات بازرگانی معادن و فلزات غیر آهنی",
+    "represents_id": "10101344606",
+    "status": "current",
+    "date": "1392/09/05",
+    "date_kind": "decision",
+    "evidence": "به سمت عضو هیات مدیره به نمایندگی شرکت خدمات بازرگانی معادن و فلزات غیر آهنی شماره ملی 10101344606"
+   }
+  },
+  {
+   "id": "doc_20.txt#21",
+   "doc": "doc_20.txt",
+   "type": "relation",
+   "text": "فرهاد زمانی -> عضو هیات مدیره @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 684,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "فرهاد زمانی",
+    "person_code": "4650360013",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "سرمایه گذاری آتیه اندیشان مس",
+    "target_id": "10102835234",
+    "represents_name": "شرکت سرمایه گذاری مس سرچشمه",
+    "represents_id": "10860513778",
+    "status": "current",
+    "date": "1392/09/05",
+    "date_kind": "decision",
+    "evidence": "به سمت عضو هیات مدیره به نمایندگی شرکت سرمایه گذاری مس سرچشمه شماره ملی 10860513778"
+   }
+  },
+  {
+   "id": "doc_20.txt#22",
+   "doc": "doc_20.txt",
+   "type": "relation",
+   "text": "منصور سلطانی -> عضو هیات مدیره @ سرمایه گذاری آتیه اندیشان مس",
+   "position": 802,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "منصور سلطانی",
+    "person_code": "0035385121",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "سرمایه گذاری آتیه اندیشان مس",
+    "target_id": "10102835234",
+    "represents_name": "شرکت خدمات فنی و مهندسی صنایع و معادن کانی مس",
+    "represents_id": "10630124147",
+    "status": "current",
+    "date": "1392/09/05",
+    "date_kind": "decision",
+    "evidence": "به سمت عضو هیات مدیره به نمایندگی شرکت خدمات فنی و مهندسی صنایع و معادن کانی مس شماره ملی 10630124147 کلیه اسناد و اوراق بهادار و تعهدآور شرکت مطابق اساسنامه با امضاء مدیرعامل و یکی از اعضای هیات مدیر"
+   }
+  }
+ ]
+}

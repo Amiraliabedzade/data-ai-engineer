@@ -1,0 +1,148 @@
+{
+ "doc": "doc_11.txt",
+ "format": "txt",
+ "status": "ok",
+ "kind": "gazette_notice",
+ "text_length": 681,
+ "notes": [],
+ "main_org": {
+  "name": "سرمایه گذاری آتیه اندیشان مس",
+  "form": "سهامی عام",
+  "id": "10102835234",
+  "reg": "242818"
+ },
+ "extractions": [
+  {
+   "id": "doc_11.txt#1",
+   "doc": "doc_11.txt",
+   "type": "date",
+   "text": "1400/01/19",
+   "position": 671,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1400/01/19",
+    "calendar": "jalali",
+    "label": "تهران — تاریخ انتشار"
+   }
+  },
+  {
+   "id": "doc_11.txt#2",
+   "doc": "doc_11.txt",
+   "type": "date",
+   "text": "27/11/1399",
+   "position": 259,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1399/11/27",
+    "calendar": "jalali",
+    "label": "عمومی فوق العاده مورخ"
+   }
+  },
+  {
+   "id": "doc_11.txt#3",
+   "doc": "doc_11.txt",
+   "type": "date",
+   "text": "5/12/99",
+   "position": 299,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1399/12/05",
+    "calendar": "jalali",
+    "label": "مجوز شماره 79451/122 مورخه"
+   }
+  },
+  {
+   "id": "doc_11.txt#4",
+   "doc": "doc_11.txt",
+   "type": "amount",
+   "text": "3000 میلیارد ریال",
+   "position": 377,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 3000,
+    "unit": "rial",
+    "multiplier_word": "میلیارد",
+    "context": "سرمایه شرکت از مبلغ",
+    "value_rial": 3000000000000
+   }
+  },
+  {
+   "id": "doc_11.txt#5",
+   "doc": "doc_11.txt",
+   "type": "amount",
+   "text": "4000 میلیارد ریال",
+   "position": 403,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 4000,
+    "unit": "rial",
+    "multiplier_word": "میلیارد",
+    "context": "میلیارد ریال به مبلغ",
+    "value_rial": 4000000000000
+   }
+  },
+  {
+   "id": "doc_11.txt#6",
+   "doc": "doc_11.txt",
+   "type": "amount",
+   "text": "4 میلیارد سهم",
+   "position": 430,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 4,
+    "unit": "shares",
+    "multiplier_word": "میلیارد",
+    "context": "میلیارد ریال منقسم به",
+    "value_count": 4000000000
+   }
+  },
+  {
+   "id": "doc_11.txt#7",
+   "doc": "doc_11.txt",
+   "type": "amount",
+   "text": "1000 ریالی",
+   "position": 444,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 1000,
+    "unit": "rial_per_share",
+    "context": "به 4 میلیارد سهم"
+   }
+  },
+  {
+   "id": "doc_11.txt#8",
+   "doc": "doc_11.txt",
+   "type": "reference",
+   "text": "مجوز شماره 79451/122",
+   "position": 272,
+   "method": "regex:permit_no",
+   "attrs": {}
+  },
+  {
+   "id": "doc_11.txt#9",
+   "doc": "doc_11.txt",
+   "type": "reference",
+   "text": "روزنامه رسمی شماره 22152 تهران — تاریخ انتشار 1400/01/19",
+   "position": 625,
+   "method": "regex:gazette_footer",
+   "attrs": {
+    "gazette_no": "22152",
+    "publication_date": "1400/01/19"
+   }
+  },
+  {
+   "id": "doc_11.txt#10",
+   "doc": "doc_11.txt",
+   "type": "organisation",
+   "text": "سرمایه گذاری آتیه اندیشان مس",
+   "position": 18,
+   "method": "header:gazette_notice",
+   "attrs": {
+    "role_hint": "document_subject",
+    "national_id": "10102835234",
+    "registration_no": "242818",
+    "legal_form": "سهامی عام"
+   }
+  }
+ ]
+}

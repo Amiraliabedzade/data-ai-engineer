@@ -1,0 +1,165 @@
+{
+ "doc": "doc_18.txt",
+ "format": "txt",
+ "status": "ok",
+ "kind": "gazette_notice",
+ "text_length": 721,
+ "notes": [],
+ "main_org": {
+  "name": "تأمین سرمایه کاردان",
+  "form": "سهامی خاص",
+  "id": "14003835315",
+  "reg": "448271"
+ },
+ "extractions": [
+  {
+   "id": "doc_18.txt#1",
+   "doc": "doc_18.txt",
+   "type": "date",
+   "text": "1399/01/06",
+   "position": 711,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1399/01/06",
+    "calendar": "jalali",
+    "label": "تهران — تاریخ انتشار"
+   }
+  },
+  {
+   "id": "doc_18.txt#2",
+   "doc": "doc_18.txt",
+   "type": "date",
+   "text": "02/03/1398",
+   "position": 146,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1398/03/02",
+    "calendar": "jalali",
+    "label": "عمومی عادی سالیانه مورخ"
+   }
+  },
+  {
+   "id": "doc_18.txt#3",
+   "doc": "doc_18.txt",
+   "type": "date",
+   "text": "16/04/98",
+   "position": 185,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1398/04/16",
+    "calendar": "jalali",
+    "label": "مجوز شماره 50739,122 مورخه"
+   }
+  },
+  {
+   "id": "doc_18.txt#4",
+   "doc": "doc_18.txt",
+   "type": "date",
+   "text": "29/12/1397",
+   "position": 292,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1397/12/29",
+    "calendar": "jalali",
+    "label": "مالی منتهی به تاریخ"
+   }
+  },
+  {
+   "id": "doc_18.txt#5",
+   "doc": "doc_18.txt",
+   "type": "reference",
+   "text": "مجوز شماره 50739,122",
+   "position": 159,
+   "method": "regex:permit_no",
+   "attrs": {}
+  },
+  {
+   "id": "doc_18.txt#6",
+   "doc": "doc_18.txt",
+   "type": "reference",
+   "text": "روزنامه رسمی شماره 21853 تهران — تاریخ انتشار 1399/01/06",
+   "position": 665,
+   "method": "regex:gazette_footer",
+   "attrs": {
+    "gazette_no": "21853",
+    "publication_date": "1399/01/06"
+   }
+  },
+  {
+   "id": "doc_18.txt#7",
+   "doc": "doc_18.txt",
+   "type": "organisation",
+   "text": "تأمین سرمایه کاردان",
+   "position": 18,
+   "method": "header:gazette_notice",
+   "attrs": {
+    "role_hint": "document_subject",
+    "national_id": "14003835315",
+    "registration_no": "448271",
+    "legal_form": "سهامی خاص"
+   }
+  },
+  {
+   "id": "doc_18.txt#8",
+   "doc": "doc_18.txt",
+   "type": "organisation",
+   "text": "مؤسسه حسابرسی بیات رایان",
+   "position": 339,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "10100168482",
+    "raw_span": "مؤسسه حسابرسی بیات رایان"
+   }
+  },
+  {
+   "id": "doc_18.txt#9",
+   "doc": "doc_18.txt",
+   "type": "organisation",
+   "text": "مؤسسه حسابرسی آزمون پرداز ایران مشهود",
+   "position": 409,
+   "method": "regex:org+national_id",
+   "attrs": {
+    "national_id": "10861687625",
+    "raw_span": "مؤسسه حسابرسی آزمون پرداز ایران مشهود"
+   }
+  },
+  {
+   "id": "doc_18.txt#10",
+   "doc": "doc_18.txt",
+   "type": "relation",
+   "text": "مؤسسه حسابرسی بیات رایان -> بازرس اصلی @ تأمین سرمایه کاردان",
+   "position": 339,
+   "method": "relation:org_link:auditor",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "مؤسسه حسابرسی بیات رایان",
+    "subject_id": "10100168482",
+    "role_raw": "بازرس اصلی",
+    "role": "auditor_principal",
+    "object_name": "تأمین سرمایه کاردان",
+    "object_id": "14003835315",
+    "date": "1398/03/02",
+    "date_kind": "decision"
+   }
+  },
+  {
+   "id": "doc_18.txt#11",
+   "doc": "doc_18.txt",
+   "type": "relation",
+   "text": "مؤسسه حسابرسی آزمون پرداز ایران مشهود -> بازرس علی البدل @ تأمین سرمایه کاردان",
+   "position": 409,
+   "method": "relation:org_link:auditor",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "مؤسسه حسابرسی آزمون پرداز ایران مشهود",
+    "subject_id": "10861687625",
+    "role_raw": "بازرس علی البدل",
+    "role": "auditor_alternate",
+    "object_name": "تأمین سرمایه کاردان",
+    "object_id": "14003835315",
+    "date": "1398/03/02",
+    "date_kind": "decision"
+   }
+  }
+ ]
+}

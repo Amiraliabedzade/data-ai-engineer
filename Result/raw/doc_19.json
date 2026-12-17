@@ -1,0 +1,277 @@
+{
+ "doc": "doc_19.txt",
+ "format": "txt",
+ "status": "ok",
+ "kind": "gazette_notice",
+ "text_length": 1115,
+ "notes": [],
+ "main_org": {
+  "name": "تأمین سرمایه کاردان",
+  "form": "سهامی خاص",
+  "id": "14003835315",
+  "reg": "448271"
+ },
+ "extractions": [
+  {
+   "id": "doc_19.txt#1",
+   "doc": "doc_19.txt",
+   "type": "date",
+   "text": "1399/01/06",
+   "position": 1105,
+   "method": "regex:date_ymd",
+   "attrs": {
+    "iso": "1399/01/06",
+    "calendar": "jalali",
+    "label": "تهران — تاریخ انتشار"
+   }
+  },
+  {
+   "id": "doc_19.txt#2",
+   "doc": "doc_19.txt",
+   "type": "date",
+   "text": "22/02/1398",
+   "position": 133,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1398/02/22",
+    "calendar": "jalali",
+    "label": "صورتجلسه هیات مدیره مورخ"
+   }
+  },
+  {
+   "id": "doc_19.txt#3",
+   "doc": "doc_19.txt",
+   "type": "date",
+   "text": "19/11/98",
+   "position": 172,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1398/11/19",
+    "calendar": "jalali",
+    "label": "مجوز شماره 60472,122 مورخ"
+   }
+  },
+  {
+   "id": "doc_19.txt#4",
+   "doc": "doc_19.txt",
+   "type": "reference",
+   "text": "مجوز شماره 60472,122",
+   "position": 146,
+   "method": "regex:permit_no",
+   "attrs": {}
+  },
+  {
+   "id": "doc_19.txt#5",
+   "doc": "doc_19.txt",
+   "type": "reference",
+   "text": "روزنامه رسمی شماره 21853 تهران — تاریخ انتشار 1399/01/06",
+   "position": 1059,
+   "method": "regex:gazette_footer",
+   "attrs": {
+    "gazette_no": "21853",
+    "publication_date": "1399/01/06"
+   }
+  },
+  {
+   "id": "doc_19.txt#6",
+   "doc": "doc_19.txt",
+   "type": "organisation",
+   "text": "تأمین سرمایه کاردان",
+   "position": 18,
+   "method": "header:gazette_notice",
+   "attrs": {
+    "role_hint": "document_subject",
+    "national_id": "14003835315",
+    "registration_no": "448271",
+    "legal_form": "سهامی خاص"
+   }
+  },
+  {
+   "id": "doc_19.txt#7",
+   "doc": "doc_19.txt",
+   "type": "person",
+   "text": "منصور سلطانی",
+   "position": 230,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "0035385121"
+   }
+  },
+  {
+   "id": "doc_19.txt#8",
+   "doc": "doc_19.txt",
+   "type": "person",
+   "text": "مریم ابراهیمی",
+   "position": 318,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "6178971966"
+   }
+  },
+  {
+   "id": "doc_19.txt#9",
+   "doc": "doc_19.txt",
+   "type": "person",
+   "text": "بهرنگ اسدی",
+   "position": 401,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "2392067600"
+   }
+  },
+  {
+   "id": "doc_19.txt#10",
+   "doc": "doc_19.txt",
+   "type": "person",
+   "text": "کیومرث شریفی",
+   "position": 491,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "2296950450"
+   }
+  },
+  {
+   "id": "doc_19.txt#11",
+   "doc": "doc_19.txt",
+   "type": "person",
+   "text": "یوسف علی شریفی",
+   "position": 581,
+   "method": "regex:name+national_code",
+   "attrs": {
+    "national_code": "6339359711"
+   }
+  },
+  {
+   "id": "doc_19.txt#12",
+   "doc": "doc_19.txt",
+   "type": "relation",
+   "text": "منصور سلطانی -> رئیس هیات مدیره @ تأمین سرمایه کاردان",
+   "position": 230,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "منصور سلطانی",
+    "person_code": "0035385121",
+    "role_raw": "رئیس هیات مدیره",
+    "role": "chair",
+    "target_name": "تأمین سرمایه کاردان",
+    "target_id": "14003835315",
+    "represents_name": "شرکت پردازشگران سامان",
+    "status": "current",
+    "date": "1398/02/22",
+    "date_kind": "decision",
+    "evidence": "نماینده شرکت پردازشگران سامان به سمت رئیس هیات مدیره و"
+   }
+  },
+  {
+   "id": "doc_19.txt#13",
+   "doc": "doc_19.txt",
+   "type": "relation",
+   "text": "مریم ابراهیمی -> نایب رئیس هیات مدیره @ تأمین سرمایه کاردان",
+   "position": 318,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "مریم ابراهیمی",
+    "person_code": "6178971966",
+    "role_raw": "نایب رئیس هیات مدیره",
+    "role": "vice_chair",
+    "target_name": "تأمین سرمایه کاردان",
+    "target_id": "14003835315",
+    "represents_name": "بانک تجارت",
+    "status": "current",
+    "date": "1398/02/22",
+    "date_kind": "decision",
+    "evidence": "نماینده بانک تجارت به سمت نایب رئیس هیات مدیره و"
+   }
+  },
+  {
+   "id": "doc_19.txt#14",
+   "doc": "doc_19.txt",
+   "type": "relation",
+   "text": "بهرنگ اسدی -> عضو هیات مدیره @ تأمین سرمایه کاردان",
+   "position": 401,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "بهرنگ اسدی",
+    "person_code": "2392067600",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "تأمین سرمایه کاردان",
+    "target_id": "14003835315",
+    "represents_name": "شرکت سرمایه گذاری ایرانیان",
+    "status": "current",
+    "date": "1398/02/22",
+    "date_kind": "decision",
+    "evidence": "نماینده شرکت سرمایه گذاری ایرانیان به سمت عضو هیات مدیره و"
+   }
+  },
+  {
+   "id": "doc_19.txt#15",
+   "doc": "doc_19.txt",
+   "type": "relation",
+   "text": "کیومرث شریفی -> عضو هیات مدیره @ تأمین سرمایه کاردان",
+   "position": 491,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "کیومرث شریفی",
+    "person_code": "2296950450",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "تأمین سرمایه کاردان",
+    "target_id": "14003835315",
+    "represents_name": "شرکت مهندسین مشاور تجارت",
+    "status": "current",
+    "date": "1398/02/22",
+    "date_kind": "decision",
+    "evidence": "نماینده شرکت مهندسین مشاور تجارت به سمت عضو هیات مدیره و"
+   }
+  },
+  {
+   "id": "doc_19.txt#16",
+   "doc": "doc_19.txt",
+   "type": "relation",
+   "text": "یوسف علی شریفی -> عضو هیات مدیره @ تأمین سرمایه کاردان",
+   "position": 581,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "یوسف علی شریفی",
+    "person_code": "6339359711",
+    "role_raw": "عضو هیات مدیره",
+    "role": "board_member",
+    "target_name": "تأمین سرمایه کاردان",
+    "target_id": "14003835315",
+    "represents_name": "شرکت اعتبارسنجی حافظ سامان ایرانیان",
+    "status": "current",
+    "date": "1398/02/22",
+    "date_kind": "decision",
+    "evidence": "نماینده شرکت اعتبارسنجی حافظ سامان ایرانیان به سمت عضو هیات مدیره و مدیرعامل انتخاب گردیدند. کلیه اسناد و اوراق بهادار و تعهدآور شرکت به امضای مشترک مدیرعامل و یکی از اعضای هیات مدیره همراه با مهر شرک"
+   }
+  },
+  {
+   "id": "doc_19.txt#17",
+   "doc": "doc_19.txt",
+   "type": "relation",
+   "text": "یوسف علی شریفی -> مدیرعامل @ تأمین سرمایه کاردان",
+   "position": 581,
+   "method": "relation:person_role:clause",
+   "attrs": {
+    "kind": "person_role",
+    "person_name": "یوسف علی شریفی",
+    "person_code": "6339359711",
+    "role_raw": "مدیرعامل",
+    "role": "ceo",
+    "target_name": "تأمین سرمایه کاردان",
+    "target_id": "14003835315",
+    "represents_name": "شرکت اعتبارسنجی حافظ سامان ایرانیان",
+    "status": "current",
+    "date": "1398/02/22",
+    "date_kind": "decision",
+    "evidence": "نماینده شرکت اعتبارسنجی حافظ سامان ایرانیان به سمت عضو هیات مدیره و مدیرعامل انتخاب گردیدند. کلیه اسناد و اوراق بهادار و تعهدآور شرکت به امضای مشترک مدیرعامل و یکی از اعضای هیات مدیره همراه با مهر شرک"
+   }
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "doc": "doc_01.docx",
+ "format": "docx",
+ "status": "ok",
+ "kind": "authority_notice",
+ "text_length": 1981,
+ "notes": [],
+ "main_org": {
+  "name": "گروه پتروشیمی تابان فردا",
+  "form": "سهامی عام"
+ },
+ "extractions": [
+  {
+   "id": "doc_01.docx#1",
+   "doc": "doc_01.docx",
+   "type": "date",
+   "text": "29/11/1403",
+   "position": 82,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1403/11/29",
+    "calendar": "jalali",
+    "label": "و ناشرانبسمه تعالی تاریخ:"
+   }
+  },
+  {
+   "id": "doc_01.docx#2",
+   "doc": "doc_01.docx",
+   "type": "date",
+   "text": "29/11/1403",
+   "position": 118,
+   "method": "regex:date_dmy",
+   "attrs": {
+    "iso": "1403/11/29",
+    "calendar": "jalali",
+    "label": "یخ: 29/11/1403 کد: DPM-IOP-03I-77تاریخ:"
+   }
+  },
+  {
+   "id": "doc_01.docx#3",
+   "doc": "doc_01.docx",
+   "type": "amount",
+   "text": "25,000,000 میلیون ریال",
+   "position": 907,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 25000000,
+    "unit": "rial",
+    "multiplier_word": "میلیون",
+    "context": "اجاره در دست انتشار:",
+    "value_rial": 25000000000000
+   }
+  },
+  {
+   "id": "doc_01.docx#4",
+   "doc": "doc_01.docx",
+   "type": "amount",
+   "text": "23 درصد",
+   "position": 948,
+   "method": "regex:number+unit",
+   "attrs": {
+    "value": 23,
+    "unit": "percent",
+    "context": "ریال, نرخ درآمد اجاره:"
+   }
+  },
+  {
+   "id": "doc_01.docx#5",
+   "doc": "doc_01.docx",
+   "type": "reference",
+   "text": "DPM-IOP-03I-77",
+   "position": 97,
+   "method": "regex:permit_no",
+   "attrs": {}
+  },
+  {
+   "id": "doc_01.docx#6",
+   "doc": "doc_01.docx",
+   "type": "reference",
+   "text": "DPM-IOP-03I-77",
+   "position": 133,
+   "method": "regex:permit_no",
+   "attrs": {}
+  },
+  {
+   "id": "doc_01.docx#7",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "گروه پتروشیمی تابان فردا",
+   "position": 426,
+   "method": "header:authority_notice",
+   "attrs": {
+    "role_hint": "document_subject",
+    "legal_form": "سهامی عام"
+   }
+  },
+  {
+   "id": "doc_01.docx#8",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "واسط مالی شهریور پنجم",
+   "position": 748,
+   "method": "regex:authority_list:issuer",
+   "attrs": {
+    "legal_form": "با مسئولیت محدود",
+    "role_hint": "issuer"
+   }
+  },
+  {
+   "id": "doc_01.docx#9",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "واسط مالی شهریور پنجم -> issuer @ گروه پتروشیمی تابان فردا",
+   "position": 748,
+   "method": "relation:org_link:authority_list",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "واسط مالی شهریور پنجم",
+    "role_raw": "ناشر",
+    "role": "issuer",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  },
+  {
+   "id": "doc_01.docx#10",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "بانک تجارت",
+   "position": 1065,
+   "method": "regex:authority_list:guarantor",
+   "attrs": {
+    "legal_form": "سهامی عام",
+    "role_hint": "guarantor"
+   }
+  },
+  {
+   "id": "doc_01.docx#11",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "بانک تجارت -> guarantor @ گروه پتروشیمی تابان فردا",
+   "position": 1065,
+   "method": "relation:org_link:authority_list",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "بانک تجارت",
+    "role_raw": "ضامن",
+    "role": "guarantor",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  },
+  {
+   "id": "doc_01.docx#12",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "موسسه حسابرسی و خدمات مالی حافظ گام",
+   "position": 1097,
+   "method": "regex:authority_list:auditor",
+   "attrs": {
+    "role_hint": "auditor"
+   }
+  },
+  {
+   "id": "doc_01.docx#13",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "موسسه حسابرسی و خدمات مالی حافظ گام -> auditor @ گروه پتروشیمی تابان فردا",
+   "position": 1097,
+   "method": "relation:org_link:authority_list",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "موسسه حسابرسی و خدمات مالی حافظ گام",
+    "role_raw": "حسابرس",
+    "role": "auditor",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  },
+  {
+   "id": "doc_01.docx#14",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "تأمین سرمایه کاردان",
+   "position": 1178,
+   "method": "regex:authority_list:underwriter",
+   "attrs": {
+    "legal_form": "سهامی عام",
+    "role_hint": "underwriter"
+   }
+  },
+  {
+   "id": "doc_01.docx#15",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "تأمین سرمایه کاردان -> underwriter @ گروه پتروشیمی تابان فردا",
+   "position": 1178,
+   "method": "relation:org_link:authority_list",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "تأمین سرمایه کاردان",
+    "role_raw": "متعهدین پذیره نویسی",
+    "role": "underwriter",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  },
+  {
+   "id": "doc_01.docx#16",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "صندوق سرمایه گذاری در اوراق بهادار با درآمد ثابت کاردان",
+   "position": 1211,
+   "method": "regex:authority_list:underwriter",
+   "attrs": {
+    "role_hint": "underwriter"
+   }
+  },
+  {
+   "id": "doc_01.docx#17",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "صندوق سرمایه گذاری در اوراق بهادار با درآمد ثابت کاردان -> underwriter @ گروه پتروشیمی تابان فردا",
+   "position": 1211,
+   "method": "relation:org_link:authority_list",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "صندوق سرمایه گذاری در اوراق بهادار با درآمد ثابت کاردان",
+    "role_raw": "متعهدین پذیره نویسی",
+    "role": "underwriter",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  },
+  {
+   "id": "doc_01.docx#18",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "تأمین سرمایه سپهر",
+   "position": 1178,
+   "method": "regex:authority_list:underwriter",
+   "attrs": {
+    "legal_form": "سهامی خاص",
+    "role_hint": "underwriter"
+   }
+  },
+  {
+   "id": "doc_01.docx#19",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "تأمین سرمایه سپهر -> underwriter @ گروه پتروشیمی تابان فردا",
+   "position": 1178,
+   "method": "relation:org_link:authority_list",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "تأمین سرمایه سپهر",
+    "role_raw": "متعهدین پذیره نویسی",
+    "role": "underwriter",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  },
+  {
+   "id": "doc_01.docx#20",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "تأمین سرمایه کاردان",
+   "position": 1342,
+   "method": "regex:authority_list:market_maker",
+   "attrs": {
+    "legal_form": "سهامی عام",
+    "role_hint": "market_maker"
+   }
+  },
+  {
+   "id": "doc_01.docx#21",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "تأمین سرمایه کاردان -> market_maker @ گروه پتروشیمی تابان فردا",
+   "position": 1342,
+   "method": "relation:org_link:authority_list",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "تأمین سرمایه کاردان",
+    "role_raw": "بازارگردانان",
+    "role": "market_maker",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  },
+  {
+   "id": "doc_01.docx#22",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "تأمین سرمایه سپهر",
+   "position": 1342,
+   "method": "regex:authority_list:market_maker",
+   "attrs": {
+    "legal_form": "سهامی خاص",
+    "role_hint": "market_maker"
+   }
+  },
+  {
+   "id": "doc_01.docx#23",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "تأمین سرمایه سپهر -> market_maker @ گروه پتروشیمی تابان فردا",
+   "position": 1342,
+   "method": "relation:org_link:authority_list",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "تأمین سرمایه سپهر",
+    "role_raw": "بازارگردانان",
+    "role": "market_maker",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  },
+  {
+   "id": "doc_01.docx#24",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "کارگزاری بانک تجارت",
+   "position": 1428,
+   "method": "regex:authority_list:selling_agent",
+   "attrs": {
+    "legal_form": "سهامی خاص",
+    "role_hint": "selling_agent"
+   }
+  },
+  {
+   "id": "doc_01.docx#25",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "کارگزاری بانک تجارت -> selling_agent @ گروه پتروشیمی تابان فردا",
+   "position": 1428,
+   "method": "relation:org_link:authority_list",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "کارگزاری بانک تجارت",
+    "role_raw": "عامل فروش",
+    "role": "selling_agent",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  },
+  {
+   "id": "doc_01.docx#26",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "سپرده گذاری مرکزی اوراق بهادار و تسویه وجوه",
+   "position": 1479,
+   "method": "regex:authority_list:paying_agent",
+   "attrs": {
+    "legal_form": "سهامی عام",
+    "role_hint": "paying_agent"
+   }
+  },
+  {
+   "id": "doc_01.docx#27",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "سپرده گذاری مرکزی اوراق بهادار و تسویه وجوه -> paying_agent @ گروه پتروشیمی تابان فردا",
+   "position": 1479,
+   "method": "relation:org_link:authority_list",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "سپرده گذاری مرکزی اوراق بهادار و تسویه وجوه",
+    "role_raw": "عامل پرداخت",
+    "role": "paying_agent",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  },
+  {
+   "id": "doc_01.docx#28",
+   "doc": "doc_01.docx",
+   "type": "organisation",
+   "text": "صنایع پتروشیمی خلیج فارس",
+   "position": "table0.row1",
+   "method": "table:underlying_shares",
+   "attrs": {
+    "legal_form": "سهامی عام",
+    "role_hint": "underlying_shares"
+   }
+  },
+  {
+   "id": "doc_01.docx#29",
+   "doc": "doc_01.docx",
+   "type": "relation",
+   "text": "صنایع پتروشیمی خلیج فارس -> underlying_shares @ گروه پتروشیمی تابان فردا",
+   "position": "table0.row1",
+   "method": "relation:org_link:table",
+   "attrs": {
+    "kind": "org_link",
+    "subject_name": "صنایع پتروشیمی خلیج فارس",
+    "role_raw": "سهام مبنای انتشار",
+    "role": "underlying_shares",
+    "object_name": "گروه پتروشیمی تابان فردا",
+    "date": "1403/11/29",
+    "date_kind": "notice"
+   }
+  }
+ ]
+}
